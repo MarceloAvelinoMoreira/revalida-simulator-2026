@@ -29,7 +29,7 @@ const ResultsTransfer = (() => {
   function exportFile() {
     try {
       const data = backup(), url = URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
-      const link = document.createElement('a'); link.href=url; link.download='revalidda-resultados-'+new Date().toISOString().slice(0,10)+'.json';
+      const link = document.createElement('a'); link.href=url; link.download='mednexo-resultados-'+new Date().toISOString().slice(0,10)+'.json';
       document.body.appendChild(link); link.click(); link.remove(); setTimeout(()=>URL.revokeObjectURL(url),30000);
       status('Arquivo de resultados gerado. Salve-o e transfira para o outro dispositivo.');
     } catch (_) { status('Não foi possível exportar os resultados. Verifique os dados e tente novamente.'); }

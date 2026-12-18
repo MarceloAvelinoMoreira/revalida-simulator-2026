@@ -1,7 +1,7 @@
 {
-  "name": "REVALIDDA Simulator",
-  "short_name": "REVALIDDA",
-  "description": "Simulado oficial do REVALIDA com Knowledge Base educacional v1.0.",
+  "name": "MedNexo",
+  "short_name": "MedNexo",
+  "description": "Prepare-se para o ENAMED e o TPI com questões comentadas, simulados, trilhas de estudo, Plantão e estatísticas de desempenho.",
   "lang": "pt-BR",
   "id": "../",
   "start_url": "../index.html",

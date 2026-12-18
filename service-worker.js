@@ -1,3 +1,4 @@
+// MedNexo identity refresh 2026-12-17; existing study storage is retained.
 /* Root-scope offline shell. Online requests always check the current Pages files. */
 const CACHE_NAME = 'revalida-app-startup-v1';
 const APP_ROOT = new URL(self.location.pathname.endsWith('/netlify-dist/service-worker.js') ? '../' : './', self.location.href);

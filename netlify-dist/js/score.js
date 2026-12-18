@@ -9,7 +9,7 @@ function calcScorePercent(correctCount, wrongCount) {
 function scoreTitleForPercent(pct) {
   const titles = [
     [90, '🏆 Excelente!', 'Desempenho extraordinário nesta prova.'],
-    [75, '👏 Muito bom!', 'Você está bem preparado para o Revalida.'],
+    [75, '👏 Muito bom!', 'Você está avançando na preparação para o ENAMED e o TPI.'],
     [60, '📈 Bom trabalho!', 'Continue revisando os pontos de atenção.'],
     [0, '💪 Continue praticando!', 'A prática leva à perfeição.']
   ];

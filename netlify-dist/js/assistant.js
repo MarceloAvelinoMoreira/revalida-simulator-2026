@@ -48,8 +48,8 @@ function toggleAssistant(force) {
   panel.classList.toggle("is-open", assistantOpen);
   panel.setAttribute("aria-hidden", String(!assistantOpen));
   launcher.setAttribute("aria-expanded", String(assistantOpen));
-  launcher.setAttribute("aria-label", `${assistantOpen ? "Fechar" : "Abrir"} assistente virtual REVALIDDA`);
-  launcher.title = assistantOpen ? "Fechar Assistente REVALIDDA" : "Abrir Assistente REVALIDDA";
+  launcher.setAttribute("aria-label", `${assistantOpen ? "Fechar" : "Abrir"} assistente virtual MedNexo`);
+  launcher.title = assistantOpen ? "Fechar Assistente MedNexo" : "Abrir Assistente MedNexo";
   const tooltip = launcher.querySelector?.(".brain-tooltip");
   if (tooltip) tooltip.textContent = launcher.title;
   panel.inert = !assistantOpen;

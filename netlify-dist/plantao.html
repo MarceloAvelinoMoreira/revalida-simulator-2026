@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a0e1a">
-<title>REVALIDDA Plantão — piloto</title>
+<title>MedNexo Plantão — piloto</title>
 <link rel="icon" href="assets/brain-icon-192.png">
 <link rel="stylesheet" href="css/plantao.css?v=2">
 <link rel="stylesheet" href="css/plantao-polish.css?v=4">
@@ -12,15 +12,15 @@
 <link rel="stylesheet" href="css/plantao-icons.css?v=1">
 </head>
 <body>
-<header class="topbar"><a class="return-link" href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 5-7 7 7 7M5 12h14"/></svg><span>Voltar ao REVALIDDA</span></a><span class="test-label">Versão Piloto</span></header>
+<header class="topbar"><a class="return-link" href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 5-7 7 7 7M5 12h14"/></svg><span>Voltar ao MedNexo</span></a><span class="test-label">Versão Piloto</span></header>
 <main id="plantao-main">
-  <header class="intro"><div><h1>REVALIDDA Plantão</h1><p>Um hospital. Cinco áreas. <br>Seu conhecimento em prática.</p></div><button type="button" id="brain-guide" class="brain-guide" aria-expanded="false" aria-controls="guide-panel"><img src="assets/brain-icon-192.png" alt="" width="88" height="88"><span><strong>Seu guia de plantão</strong><small>Toque para uma orientação</small></span></button></header>
+  <header class="intro"><div><h1>MedNexo Plantão</h1><p>Um hospital. Cinco áreas. <br>Seu conhecimento em prática.</p></div><button type="button" id="brain-guide" class="brain-guide" aria-expanded="false" aria-controls="guide-panel"><img src="assets/brain-icon-192.png" alt="" width="88" height="88"><span><strong>Seu guia de plantão</strong><small>Toque para uma orientação</small></span></button></header>
   <section id="guide-panel" class="guide-panel" hidden aria-labelledby="guide-title"><h2 id="guide-title">Vamos por partes.</h2><p id="guide-text"></p><p>20 XP por acerto e 5 XP por tentativa na primeira resposta. Revisar não duplica XP.</p><button type="button" id="guide-close" class="subtle">Fechar orientação</button></section>
   <p class="pilot-note">Piloto com 15 questões do TPI 2: três por área. Atividade educacional, não uma ferramenta de atendimento clínico.</p>
   <p id="storage-warning" role="alert" hidden></p>
   <section class="career" aria-label="Seu progresso no Plantão"><div><strong class="rank-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 8 4v7c0 4-8 9-8 9s-8-5-8-9V6Z"/><path d="m8 12 3 3 5-6"/></svg><span id="rank">Acadêmico</span></strong><span id="xp">0 XP</span></div><progress id="level" max="100" value="0" aria-label="XP para o próximo nível"></progress><p id="career-summary">Nenhuma questão respondida ainda.</p><p id="next-rank" class="next-rank"></p></section>
   <nav class="tabs" aria-label="Seções do Plantão"><button type="button" data-view="hospital" aria-current="page">Hospital</button><button type="button" data-view="errors">Caderno de erros <span id="error-count">0</span></button><button type="button" data-view="achievements">Conquistas</button></nav>
-  <section id="hospital" aria-labelledby="hospital-title"><div class="section-heading"><h2 id="hospital-title">Seu hospital de estudos</h2><span>Selecione uma ala para entrar</span></div><div class="hospital"><div class="hospital-sign"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6Z"/></svg><span>Hospital REVALIDDA<small>5 setores · 15 casos no piloto</small></span><span id="hospital-progress" class="hospital-progress">0/15</span></div><div id="departments" class="departments"></div><p class="reception">Escolha livremente uma área. Seu histórico e XP continuam salvos ao trocar de setor.</p></div><button id="resume" class="primary" type="button" hidden>Retomar plantão em andamento</button><p class="reward-note">Plantões de 3 casos · comentários a cada resposta · revisão sem pressa</p></section>
+  <section id="hospital" aria-labelledby="hospital-title"><div class="section-heading"><h2 id="hospital-title">Seu hospital de estudos</h2><span>Selecione uma ala para entrar</span></div><div class="hospital"><div class="hospital-sign"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6Z"/></svg><span>Hospital MedNexo<small>5 setores · 15 casos no piloto</small></span><span id="hospital-progress" class="hospital-progress">0/15</span></div><div id="departments" class="departments"></div><p class="reception">Escolha livremente uma área. Seu histórico e XP continuam salvos ao trocar de setor.</p></div><button id="resume" class="primary" type="button" hidden>Retomar plantão em andamento</button><p class="reward-note">Plantões de 3 casos · comentários a cada resposta · revisão sem pressa</p></section>
   <section id="errors" hidden aria-labelledby="errors-title" tabindex="-1">
     <h2 id="errors-title">Caderno de erros</h2><p>Transforme cada erro em uma revisão. As questões continuam no histórico depois de um acerto — nada é apagado automaticamente.</p>
     <p id="notebook-summary" class="notebook-summary"></p>

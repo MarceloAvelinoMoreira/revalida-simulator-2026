@@ -1,4 +1,5 @@
-/* REVALIDDA Simulator Service Worker — revalida-v1.0.0 */
+// MedNexo identity refresh 2026-12-17; existing study storage is retained.
+/* MedNexo Service Worker — revalida-v1.0.0 */
 const CACHE_VERSION = "revalida-global-progress-v1";
 const CORE_ASSETS = ["./", "./index.html", "./404.html", "./manifest.webmanifest", "./css/style.css", "./js/questions.js", "./js/utils.js", "./js/storage.js", "./js/score.js", "./js/question-repository.js", "./js/eo-repository.js", "./js/resolver.js", "./js/simulator.js", "./js/review.js", "./js/app.js", "./data/eo-index.json", "./data/references.json", "./data/eo-inventory.json"];
 
