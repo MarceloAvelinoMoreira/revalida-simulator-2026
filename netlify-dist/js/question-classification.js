@@ -13085,5 +13085,1405 @@ const QuestionClassification = {
     "tema": "Saúde suplementar e planos de saúde",
     "classificacaoPendente": false,
     "fonte": "Seção da prova e tema do comentário no PDF TPI2_2026-2_Prova_Comentada.pdf"
+  },
+  "tpi-2026-2-extraordinario-001": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Nefrologia",
+    "tema": "Síndrome nefrótica",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-002": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Infectologia",
+    "tema": "Dengue e outras arboviroses",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-003": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Psiquiatria",
+    "tema": "Transtornos alimentares",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-004": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Gastroenterologia/Hepatologia",
+    "tema": "Doença Inflamatória Intestinal",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-005": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Pneumologia",
+    "tema": "Câncer de pulmão",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-006": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Psiquiatria",
+    "tema": "Psicofarmacologia",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-007": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Reumatologia",
+    "tema": "Lúpus eritematoso sistêmico",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-008": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Cardiologia",
+    "tema": "Arritmias",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-009": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Endocrinologia",
+    "tema": "Diabetes mellitus tipo 2",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-010": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Psiquiatria",
+    "tema": "Demências e quadros confusionais",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-011": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Infectologia",
+    "tema": "Sífilis no adulto",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-012": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Cardiologia",
+    "tema": "Insuficiência Cardíaca",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-013": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Endocrinologia",
+    "tema": "Cetoacidose diabética e estado hiperosmolar",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-014": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Cardiologia",
+    "tema": "Síndrome coronariana",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-015": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Infectologia",
+    "tema": "Tuberculose",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-016": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Endocrinologia",
+    "tema": "Hipotireoidismo",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-017": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Neurologia",
+    "tema": "AVCI",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-018": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Cardiologia",
+    "tema": "Hipertensão arterial sistêmica",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-019": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Infectologia",
+    "tema": "Pneumonia adquirida na comunidade",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-020": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Psiquiatria",
+    "tema": "Transtorno de pânico",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-021": {
+    "grandeArea": "cirurgia",
+    "subarea": "Abdome agudo obstrutivo",
+    "tema": "Obstrução intestinal",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-022": {
+    "grandeArea": "cirurgia",
+    "subarea": "Traumatologia",
+    "tema": "Trauma raquimedular",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-023": {
+    "grandeArea": "cirurgia",
+    "subarea": "Traumatologia",
+    "tema": "Queimaduras",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-024": {
+    "grandeArea": "cirurgia",
+    "subarea": "Perioperatório",
+    "tema": "Complicações pós-operatórias e profilaxia de TEV",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-025": {
+    "grandeArea": "cirurgia",
+    "subarea": "Traumatologia",
+    "tema": "Trauma abdominal e pélvico",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-026": {
+    "grandeArea": "cirurgia",
+    "subarea": "Ortopedia",
+    "tema": "Lombalgia e hérnia de disco",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-027": {
+    "grandeArea": "cirurgia",
+    "subarea": "Traumatologia",
+    "tema": "avaliação inicial e vias aéreas",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-028": {
+    "grandeArea": "cirurgia",
+    "subarea": "Ortopedia",
+    "tema": "Outros Temas",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-029": {
+    "grandeArea": "cirurgia",
+    "subarea": "Abdome agudo inflamatório",
+    "tema": "Apendicite aguda",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-030": {
+    "grandeArea": "cirurgia",
+    "subarea": "Cirurgia Digestiva",
+    "tema": "Câncer colorretal",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-031": {
+    "grandeArea": "cirurgia",
+    "subarea": "Abdome agudo inflamatório",
+    "tema": "Coledocolitíase e colangite",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-032": {
+    "grandeArea": "cirurgia",
+    "subarea": "Abdome agudo inflamatório",
+    "tema": "Diverticulite e doença diverticular do cólon",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-033": {
+    "grandeArea": "cirurgia",
+    "subarea": "Cirurgia Digestiva",
+    "tema": "Neoplasias pancreáticas",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-034": {
+    "grandeArea": "cirurgia",
+    "subarea": "Outros Temas - Cirurgia Geral",
+    "tema": "Hérnias da parede abdominal",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-035": {
+    "grandeArea": "cirurgia",
+    "subarea": "Perioperatório",
+    "tema": "Antibiótico E Infecção De Sítio Cirúrgico",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-036": {
+    "grandeArea": "cirurgia",
+    "subarea": "Traumatologia",
+    "tema": "Trauma cranioencefálico",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-037": {
+    "grandeArea": "cirurgia",
+    "subarea": "Abdome agudo inflamatório",
+    "tema": "Vesícula e vias biliares",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-038": {
+    "grandeArea": "cirurgia",
+    "subarea": "Urologia",
+    "tema": "Escroto agudo e torção testicular",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-039": {
+    "grandeArea": "cirurgia",
+    "subarea": "Traumatologia",
+    "tema": "Trauma torácico",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-040": {
+    "grandeArea": "cirurgia",
+    "subarea": "Traumatologia",
+    "tema": "Trauma geniturinário",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-041": {
+    "grandeArea": "pediatria",
+    "subarea": "Infectologia Pediátrica",
+    "tema": "Pneumonia na infância",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-042": {
+    "grandeArea": "pediatria",
+    "subarea": "Neonatologia",
+    "tema": "Icterícia neonatal",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-043": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Cardiopatias congênitas",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-044": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Anemia falciforme na infância",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-045": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "TDAH",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-046": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Puericultura",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-047": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Maus-tratos e violência contra a criança",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-048": {
+    "grandeArea": "pediatria",
+    "subarea": "Infectologia Pediátrica",
+    "tema": "Bronquiolite e lactente sibilante",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-049": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Sopros cardíacos e cardiopatias adquiridas",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-050": {
+    "grandeArea": "pediatria",
+    "subarea": "Nutrição e Crescimento",
+    "tema": "Aleitamento materno",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-051": {
+    "grandeArea": "pediatria",
+    "subarea": "Nutrição e Crescimento",
+    "tema": "Deficiências nutricionais específicas",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-052": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Diarreia e desidratação",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-053": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Asma na infância",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-054": {
+    "grandeArea": "pediatria",
+    "subarea": "Neonatologia",
+    "tema": "Reanimação Neonatal",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-055": {
+    "grandeArea": "pediatria",
+    "subarea": "Nutrição e Crescimento",
+    "tema": "Puberdade precoce e tardia",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-056": {
+    "grandeArea": "pediatria",
+    "subarea": "Infectologia Pediátrica",
+    "tema": "Parasitoses intestinais na infância",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-057": {
+    "grandeArea": "pediatria",
+    "subarea": "Infectologia Pediátrica",
+    "tema": "Vacinação",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-058": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Infecção urinária na infância",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-059": {
+    "grandeArea": "pediatria",
+    "subarea": "Infectologia Pediátrica",
+    "tema": "Meningite na infância",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-060": {
+    "grandeArea": "pediatria",
+    "subarea": "Infectologia Pediátrica",
+    "tema": "Sarampo, rubéola, caxumba e varicela",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-061": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Cervicite e vulvovaginite",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-062": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Sangramento uterino anormal",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-063": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Câncer de mama",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-064": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Métodos contraceptivos",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-065": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Toxoplasmose na gestação",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-066": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Infecções e gestação",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-067": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Amenorreia",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-068": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Aleitamento materno e mastite puerperal",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-069": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Partograma e distocia",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-070": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Abortamento",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-071": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Rastreamento do câncer de colo uterino",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-072": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Hemorragia pós-parto",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-073": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Gravidez ectópica",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-074": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Doença inflamatória pélvica",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-075": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Violência sexual e profilaxia pós-exposição",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-076": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Pré-eclâmpsia e eclâmpsia",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-077": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Sífilis na gestação e sífilis congênita",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-078": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Climatério",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-079": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Diabetes na gestação",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-080": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Tumores anexiais e câncer de ovário",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-081": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Políticas Públicas e SUS",
+    "tema": "Programa Nacional de Imunizações",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-082": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Epidemiologia",
+    "tema": "Sensibilidade, especificidade e valores preditivos",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-083": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Epidemiologia",
+    "tema": "Rastreamento populacional",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-084": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Epidemiologia",
+    "tema": "Tipos de estudos epidemiológicos",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-085": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Políticas Públicas e SUS",
+    "tema": "Saúde da mulher",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-086": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Ética Médica",
+    "tema": "Bioética e dilemas éticos",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-087": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Políticas Públicas e SUS",
+    "tema": "Saúde do trabalhador",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-088": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Políticas Públicas e SUS",
+    "tema": "Saúde da população quilombola",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-089": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Ética Médica",
+    "tema": "Código de Ética Médica",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-090": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Epidemiologia",
+    "tema": "Vigilância Epidemiológica",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-091": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Atenção Primária",
+    "tema": "Comunicação clínica e relação médico-paciente",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-092": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Epidemiologia",
+    "tema": "Indicadores em Saúde",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-093": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Atenção Primária",
+    "tema": "Cuidados paliativos",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-094": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Atenção Primária",
+    "tema": "Territorialização e diagnóstico comunitário",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-095": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Ética Médica",
+    "tema": "Atendimento ao adolescente e sigilo",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-096": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Atenção Primária",
+    "tema": "Saúde do idoso",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-097": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Epidemiologia",
+    "tema": "Curva epidêmica e investigação de surtos",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-098": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Epidemiologia",
+    "tema": "Notificação compulsória e violência",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-099": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Ética Médica",
+    "tema": "Declaração de óbito",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-extraordinario-100": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Epidemiologia",
+    "tema": "Vigilância em saúde ambiental",
+    "classificacaoPendente": false,
+    "fonte": "Seção e tema do PDF TPI_Extraordinario_2026-2_INTERATIVA.pdf"
+  },
+  "tpi-2026-2-tpi4-001": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Psiquiatria",
+    "tema": "Psicofarmacologia",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-002": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Cardiologia",
+    "tema": "Insuficiência Cardíaca",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-003": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Hematologia",
+    "tema": "Coagulação intravascular disseminada",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-004": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Reumatologia",
+    "tema": "Artrite reumatoide",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-005": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Neurologia",
+    "tema": "Cefaleias",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-006": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Gastroenterologia/Hepatologia",
+    "tema": "Doença ulcerosa péptica",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-007": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Oftalmologia",
+    "tema": "Glaucoma",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-008": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Otorrinolaringologia",
+    "tema": "Vertigem periférica",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-009": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Endocrinologia",
+    "tema": "Diabetes mellitus tipo 2",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-010": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Endocrinologia",
+    "tema": "Tireotoxicose",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-011": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Gastroenterologia/Hepatologia",
+    "tema": "Hepatopatias autoimunes",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-012": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Gastroenterologia/Hepatologia",
+    "tema": "Complicações da cirrose hepática",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-013": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Infectologia",
+    "tema": "Febre amarela",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-014": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Infectologia",
+    "tema": "Doença de Chagas",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-015": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Infectologia",
+    "tema": "Pneumonia",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-016": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Hematologia",
+    "tema": "Anemias hemolíticas",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-017": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Hematologia",
+    "tema": "Linfoma não-Hodgkin",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-018": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Nefrologia",
+    "tema": "Lesão renal aguda",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-019": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Infectologia",
+    "tema": "Infecção do trato urinário no adulto",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-020": {
+    "grandeArea": "clinica_medica",
+    "subarea": "Ortopedia",
+    "tema": "Osteomielite e artrite séptica",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-021": {
+    "grandeArea": "cirurgia",
+    "subarea": "Traumatologia",
+    "tema": "Atendimento inicial ao politraumatizado",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-022": {
+    "grandeArea": "cirurgia",
+    "subarea": "Traumatologia",
+    "tema": "Trauma abdominal e pélvico",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-023": {
+    "grandeArea": "cirurgia",
+    "subarea": "Traumatologia",
+    "tema": "Trauma cranioencefálico",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-024": {
+    "grandeArea": "cirurgia",
+    "subarea": "Ortopedia",
+    "tema": "Fratura exposta",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-025": {
+    "grandeArea": "cirurgia",
+    "subarea": "Perioperatório",
+    "tema": "Antibiótico E Infecção De Sítio Cirúrgico",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-026": {
+    "grandeArea": "cirurgia",
+    "subarea": "Ortopedia",
+    "tema": "Oncologia ortopédica e osteomielite",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-027": {
+    "grandeArea": "cirurgia",
+    "subarea": "Perioperatório",
+    "tema": "Complicações Pós Operatórias + Profilaxia De TEV",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-028": {
+    "grandeArea": "cirurgia",
+    "subarea": "Outros Temas - Cirurgia Geral",
+    "tema": "Hérnias da parede abdominal",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-029": {
+    "grandeArea": "cirurgia",
+    "subarea": "Cirurgia Digestiva",
+    "tema": "Pancreatite aguda e crônica",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-030": {
+    "grandeArea": "cirurgia",
+    "subarea": "Infectologia",
+    "tema": "Raiva, tétano e mordedura animal",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-031": {
+    "grandeArea": "cirurgia",
+    "subarea": "Abdome agudo inflamatório",
+    "tema": "Colelitíase e colecistite aguda",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-032": {
+    "grandeArea": "cirurgia",
+    "subarea": "Cirurgia Oncológica",
+    "tema": "Câncer colorretal",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-033": {
+    "grandeArea": "cirurgia",
+    "subarea": "Cirurgia Digestiva",
+    "tema": "Megaesôfago e megacólon chagásicos",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-034": {
+    "grandeArea": "cirurgia",
+    "subarea": "Abdome agudo inflamatório",
+    "tema": "Apendicite aguda",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-035": {
+    "grandeArea": "cirurgia",
+    "subarea": "Perioperatório",
+    "tema": "Medicações",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-036": {
+    "grandeArea": "cirurgia",
+    "subarea": "Cirurgia Digestiva",
+    "tema": "Vesícula e vias biliares",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-037": {
+    "grandeArea": "cirurgia",
+    "subarea": "Outros Temas - Cirurgia Geral",
+    "tema": "Cirurgia De Obesidade - Indicações E Técnicas Cirúrgicas",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-038": {
+    "grandeArea": "cirurgia",
+    "subarea": "Dermatologia",
+    "tema": "Melanoma",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-039": {
+    "grandeArea": "cirurgia",
+    "subarea": "Cirurgia Digestiva",
+    "tema": "Vesícula e vias biliares",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-040": {
+    "grandeArea": "cirurgia",
+    "subarea": "Infectologia Pediátrica",
+    "tema": "Faringoamigdalite",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-041": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Imunizações na gestação",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-042": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Assistência pré-natal",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-043": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Pré-eclâmpsia e eclâmpsia",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-044": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Diabetes na gestação",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-045": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Aleitamento materno e mastite puerperal",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-046": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Incontinência urinária na mulher",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-047": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Cervicite e vulvovaginite",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-048": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ética Médica",
+    "tema": "Notificação compulsória e violência",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-049": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Câncer de mama",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-050": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Síndrome dos Ovários Policísticos",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-051": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Gestação prolongada e pós-datismo",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-052": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Gravidez ectópica",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-053": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Placenta prévia",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-054": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Pré-eclâmpsia e eclâmpsia",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-055": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Indução e condução do trabalho de parto",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-056": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Climatério",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-057": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Puerpério",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-058": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Síndrome pré-menstrual",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-059": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Ginecologia",
+    "tema": "Câncer de colo de útero e HPV",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-060": {
+    "grandeArea": "ginecologia_obstetricia",
+    "subarea": "Obstetrícia",
+    "tema": "Aspectos éticos e legais em obstetrícia",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-061": {
+    "grandeArea": "pediatria",
+    "subarea": "Infectologia Pediátrica",
+    "tema": "Bronquiolite e lactente sibilante",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-062": {
+    "grandeArea": "pediatria",
+    "subarea": "Infectologia Pediátrica",
+    "tema": "Escarlatina",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-063": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Trombocitopenias",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-064": {
+    "grandeArea": "pediatria",
+    "subarea": "Infectologia Pediátrica",
+    "tema": "Otite média aguda",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-065": {
+    "grandeArea": "pediatria",
+    "subarea": "Infectologia Pediátrica",
+    "tema": "Faringoamigdalite",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-066": {
+    "grandeArea": "pediatria",
+    "subarea": "Nutrição e Crescimento",
+    "tema": "Aleitamento materno",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-067": {
+    "grandeArea": "pediatria",
+    "subarea": "Nutrição e Crescimento",
+    "tema": "Alergia à proteína do leite de vaca",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-068": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Asma na infância",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-069": {
+    "grandeArea": "pediatria",
+    "subarea": "Neonatologia",
+    "tema": "Cuidados neonatais",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-070": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Convulsão febril",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-071": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Transtorno do espectro autista",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-072": {
+    "grandeArea": "pediatria",
+    "subarea": "Nutrição e Crescimento",
+    "tema": "Marcos do desenvolvimento neuropsicomotor",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-073": {
+    "grandeArea": "pediatria",
+    "subarea": "Infectologia Pediátrica",
+    "tema": "Vacinação",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-074": {
+    "grandeArea": "pediatria",
+    "subarea": "Nutrição e Crescimento",
+    "tema": "Avaliação nutricional pediátrica",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-075": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Infecção urinária na infância",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-076": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Sopros cardíacos e cardiopatias adquiridas",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-077": {
+    "grandeArea": "pediatria",
+    "subarea": "Neonatologia",
+    "tema": "Distúrbios metabólicos do recém-nascido",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-078": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Síndrome de Down e outras síndromes genéticas",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-079": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Cetoacidose diabética e estado hiperosmolar",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-080": {
+    "grandeArea": "pediatria",
+    "subarea": "Pediatria Geral",
+    "tema": "Reanimação pediátrica",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-081": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Epidemiologia",
+    "tema": "Estudos epidemiológicos",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-082": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Epidemiologia",
+    "tema": "Sensibilidade, especificidade e valores preditivos",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-083": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Ética Médica",
+    "tema": "Declaração de óbito",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-084": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Políticas Públicas e SUS",
+    "tema": "Política Nacional de Atenção Básica",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-085": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Políticas Públicas e SUS",
+    "tema": "Redes de Atenção à Saúde",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-086": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Políticas Públicas e SUS",
+    "tema": "Saúde indígena e ribeirinha",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-087": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Políticas Públicas e SUS",
+    "tema": "Saúde da pessoa LGBTQIA+",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-088": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Atenção Primária",
+    "tema": "Prevenção quaternária",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-089": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Epidemiologia",
+    "tema": "Notificação compulsória",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-090": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Ética Médica",
+    "tema": "Sigilo médico e prontuário",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-091": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Políticas Públicas e SUS",
+    "tema": "Controle social e conselhos de saúde",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-092": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Atenção Primária",
+    "tema": "Atributos da Atenção Primária à Saúde",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-093": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Atenção Primária",
+    "tema": "Genograma e ecomapa",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-094": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Psiquiatria",
+    "tema": "Luto e reações de adaptação",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-095": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Políticas Públicas e SUS",
+    "tema": "Financiamento do SUS",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-096": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Epidemiologia",
+    "tema": "Medidas de frequência: incidência e prevalência",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-097": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Políticas Públicas e SUS",
+    "tema": "Saúde do trabalhador",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-098": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Cardiologia",
+    "tema": "Hipertensão arterial sistêmica",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-099": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Infectologia",
+    "tema": "Leptospirose",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
+  },
+  "tpi-2026-2-tpi4-100": {
+    "grandeArea": "medicina_preventiva",
+    "subarea": "Epidemiologia",
+    "tema": "Notificação compulsória",
+    "classificacaoPendente": false,
+    "fonte": "Seção e comentário do PDF TPI4_2026-2.pdf"
   }
 };

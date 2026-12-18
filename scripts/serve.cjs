@@ -7,7 +7,7 @@ const root = path.resolve(__dirname, "..");
 if (fs.existsSync(path.join(root, ".env"))) process.loadEnvFile(path.join(root, ".env"));
 process.env.REVALIDDA_LOCAL = "true";
 const { handler } = require("../netlify/functions/assistant.js");
-const types = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".svg": "image/svg+xml", ".webmanifest": "application/manifest+json" };
+const types = { ".pdf": "application/pdf", ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".svg": "image/svg+xml", ".webmanifest": "application/manifest+json" };
 const server = http.createServer(async (req, res) => {
   try {
   const url = new URL(req.url, "http://localhost");

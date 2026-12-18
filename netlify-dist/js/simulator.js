@@ -16,6 +16,19 @@ async function callAI(systemPrompt, userPrompt, onChunk, onDone, onError, maxTok
 
 let currentEduView = null;
 
+// Some source explanations are diagrams. Reveal them only in educational panels.
+function appendSourceCommentMedia(container, question) {
+  if (!container || !Array.isArray(question?.commentImages)) return;
+  for (const [index, src] of question.commentImages.entries()) {
+    if (!/^assets\/tpi-[a-z0-9-]+\/[a-z0-9.-]+\.(?:png|jpe?g|webp)$/i.test(src)) continue;
+    const figure = document.createElement('figure'); figure.className = 'source-comment-figure';
+    const image = document.createElement('img'); image.src = src; image.loading = 'lazy';
+    image.alt = `Resolução original do PDF · questão ${question.n} · figura ${index + 1}`;
+    image.style.maxWidth = '100%'; image.style.height = 'auto';
+    figure.appendChild(image); container.appendChild(figure);
+  }
+}
+
 function hideEduSurfaces() {
   const aiBox = document.getElementById('ai-box');
   const aiBody = document.getElementById('ai-box-body');
@@ -90,6 +103,7 @@ async function justifyAnswer() {
   aiBox.classList.add('visible');
   aiBody.classList.remove('ai-typing');
   setProse(aiBody, text || 'Justificativa indisponível para esta questão.');
+  appendSourceCommentMedia(aiBody, questions[currentIndex]);
   btn.classList.remove('loading');
   btn.textContent = 'Ocultar justificativa';
   btn.setAttribute('aria-expanded', 'true');
@@ -126,6 +140,7 @@ function toggleComment() {
   if (panel.style.display === 'none') {
     panel.style.display = 'block';
     setProse(document.getElementById('comment-panel-body'), body);
+    appendSourceCommentMedia(document.getElementById('comment-panel-body'), questions[currentIndex]);
     btn.classList.add('active');
     btn.setAttribute('aria-expanded', 'true');
   } else {

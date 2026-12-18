@@ -129,6 +129,7 @@ window.rvJustify=async function(i){
     var view = resolved.view || {};
     if (view.sourceCommentImported) {
       box.textContent = view.comment;
+      if (typeof appendSourceCommentMedia === 'function') appendSourceCommentMedia(box, q);
       btn.innerHTML='✦ Ocultar justificativa';
       btn.classList.remove('loading');
       return;

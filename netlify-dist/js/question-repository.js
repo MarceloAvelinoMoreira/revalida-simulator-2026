@@ -22,6 +22,8 @@ const QuestionRepository = (() => {
     "tpi-2026-2-tpi3",
     "tpi-2026-2-tpi1",
     "tpi-2026-2-tpi2",
+    "tpi-2026-2-extraordinario",
+    "tpi-2026-2-tpi4",
   ];
 
   function assertBank() {

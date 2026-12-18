@@ -10,7 +10,7 @@ function setup(initial = {}) {
     return nodes.get(id);
   };
   const c = vm.createContext({console, setTimeout,clearTimeout,performance:{now:()=>clockTime},setInterval:fn=>{clockLoops.set(++clockId,fn);return clockId;},clearInterval:id=>clockLoops.delete(id), window:{scrollTo(){},addEventListener:(name,fn)=>listeners.set(name,fn)}, localStorage:{getItem:k=>saved.get(k)||null,setItem:(k,v)=>saved.set(k,v),removeItem:k=>saved.delete(k)},document:{getElementById:node,createElement:()=>node('button'+Math.random()),querySelectorAll:()=>[],querySelector:()=>node('query'),addEventListener(){}},insertSoftHyphens:s=>s,formatProseHtml:s=>s});
-  for (const f of ['questions.js','questions-2026-2.js','questions-facisa.js','questions-quinzena-01.js','questions-tutoria-semana-01.js','questions-tpi-2026-2-tpi3.js','questions-quinzena-02.js','questions-tpi-2026-2-tpi1.js','questions-tpi-2026-2-tpi2.js','utils.js','storage.js','score.js','question-repository.js','question-classification.js','area-repository.js','quiz-clock.js','simulator.js','rapid.js','areas.js','statistics.js','results-transfer.js']) vm.runInContext(fs.readFileSync(path.join(root,'netlify-dist/js',f),'utf8'),c);
+  for (const f of ['questions.js','questions-2026-2.js','questions-facisa.js','questions-quinzena-01.js','questions-tutoria-semana-01.js','questions-tpi-2026-2-tpi3.js','questions-quinzena-02.js','questions-tpi-2026-2-tpi1.js','questions-tpi-2026-2-tpi2.js','questions-tpi-2026-2-extraordinario.js','questions-tpi-2026-2-tpi4.js','utils.js','storage.js','score.js','question-repository.js','question-classification.js','area-repository.js','quiz-clock.js','simulator.js','rapid.js','areas.js','statistics.js','results-transfer.js']) vm.runInContext(fs.readFileSync(path.join(root,'netlify-dist/js',f),'utf8'),c);
   const run = source=>vm.runInContext(source,c);
   // Tests never call a provider. Educational rendering is checked separately below.
   run('loadEduForCurrent = async () => null; syncExtraButtons = () => {}; renderTakeHome = () => {}; renderKeyPoints = () => {}; renderAltRationales = () => {};');
@@ -146,6 +146,36 @@ test('TPI 2: complete source comments, stable numbering, figures, origins and st
   assert.match(node('rapid-list').innerHTML,/<img /);
 });
 
+test('TPI Extraordinário: source keys, complete comments, figures and study modes',()=>{
+  const {run,node}=setup();
+  const specs=[['tpi-2026-2-extraordinario',100]];
+  for(const [id,count] of specs){
+    const qs=run(`QuestionRepository.getEdition('${id}').questions`);assert.equal(qs.length,count);
+    assert.equal(new Set(qs.map(q=>q.id)).size,count);
+    for(const q of qs){assert.equal(q.opts.length,4);assert.match(q.answer,/^[A-D]$/);assert.ok(q.officialComment.length>100);assert.equal(q.sourceCommentImported,true);for(const image of [...(q.image?[q.image]:[]),...(q.commentImages||[])])assert.ok(fs.existsSync(path.join(root,'netlify-dist',image)));}
+    run(`selectedMode='year';selectedYear='${id}';startQuiz()`);assert.equal(run('questions.length'),count);
+    run('handleAnswer(questions[0].answer,document.createElement("button"),questions[0])');assert.equal(run('correct'),1);
+    run(`goHome();openRapidAnswers('${id}')`);assert.equal(run('rapidQuestions.length'),count);assert.equal((node('rapid-list').innerHTML.match(/<article/g)||[]).length,1);
+    assert.equal(run(`AreaRepository.all.filter(q=>q.year==='${id}').length`),count);
+  }
+  const extra=run('QuestionRepository.getEdition("tpi-2026-2-extraordinario").questions');assert.equal(extra.filter(q=>q.image).map(q=>q.n).join(','),'8,13,14,36');
+  for(const area of run('Object.keys(AreaRepository.areas)'))assert.equal(run(`AreaRepository.filter({exam:'tpi-2026-2-extraordinario',area:'${area}'}).length`),20);
+});
+
+test('TPI4 full PDF: 100 source comments/keys, five areas, four figures, no reuse of unrelated partial item IDs',()=>{
+  const {run,node}=setup();const id='tpi-2026-2-tpi4';
+  const qs=run(`QuestionRepository.getEdition('${id}').questions`);assert.equal(qs.length,100);
+  for(const [i,q] of qs.entries()){assert.equal(q.n,i+1);assert.equal(q.opts.length,4);assert.match(q.answer,/^[A-D]$/);assert.equal(q.correctAnswer,q.answer);assert.equal(q.sourceCommentImported,true);assert.ok(q.officialComment.length>250);assert.match(q.answerNote,/TPI 5/);if(q.image)assert.ok(fs.existsSync(path.join(root,'netlify-dist',q.image)));}
+  assert.equal(qs.filter(q=>q.image).map(q=>q.n).join(','),'4,14,33,93');
+  for(const area of run('Object.keys(AreaRepository.areas)'))assert.equal(run(`AreaRepository.filter({exam:'${id}',area:'${area}'}).length`),20);
+  assert.equal(run('QuestionRepository.getById("tpi-2026-tpi4-sc-mfc-005")'),null);
+  assert.equal(run('QuestionRepository.getEdition("tpi-2026-tpi4-sc-mfc")'),null);
+  assert.ok(!run('QuestionRepository.listEditions()').includes('tpi-2026-tpi4-sc-mfc'));
+  run(`selectedMode='year';selectedYear='${id}';startQuiz()`);assert.equal(run('questions.length'),100);run('handleAnswer(questions[0].answer,document.createElement("button"),questions[0])');assert.equal(run('correct'),1);
+  run(`goHome();openRapidAnswers('${id}')`);assert.equal(run('rapidQuestions.length'),100);assert.equal((node('rapid-list').innerHTML.match(/<article/g)||[]).length,1);
+  const html=fs.readFileSync(path.join(root,'index.html'),'utf8');assert.ok(html.includes('Hardwork — Resumos de MG'));assert.ok(html.includes(`data-year="${id}"`));
+});
+
 test('custom area pool: quantity bounds, exclusive area, all areas and preserved exam IDs',()=>{
   const {run,node}=setup();
   run('selectedMode="custom";selectCustomArea("ginecologia_obstetricia");selectQty(50,document.createElement("button"));buildQuestions()');
@@ -155,7 +185,7 @@ test('custom area pool: quantity bounds, exclusive area, all areas and preserved
   run(`selectQty(${total+1},document.createElement("button"))`);
   assert.equal(node('start-btn').disabled,true);
   assert.equal(node('custom-qty-input').max,total);
-  run('selectCustomArea("")');assert.equal(run('customQuestionPool().length'),1835);
+  run('selectCustomArea("")');assert.equal(run('customQuestionPool().length'),2035);
   for(const [id,label] of [['facisa','Temas Menos e Mais'],['quinzena-01','Tutoria Quinzenal'],['tutoria-semana-01','Tutoria Primeira Semana']]) {
     assert.equal(run(`QuestionRepository.getEdition('${id}').label`),label);
     assert.ok(run(`QuestionRepository.getAllQuestions().filter(q=>q.year==='${id}').every(q=>q.label==='${label}')`));
@@ -266,9 +296,9 @@ test('released cloud/account quiz state cannot replay answers or erase a resumab
 test('all IDs audited once; five actual counts; original content, keys, comments and media untouched',()=>{
   const {run}=setup();
   const report=JSON.parse(fs.readFileSync(path.join(root,'netlify-dist/data/question-classification-report.json')));
-  assert.equal(run('AreaRepository.all.length'),1835);
-  assert.equal(new Set(report.questions.map(q=>q.id)).size,1835);
-  assert.equal(report.classified+report.pending,1835);
+  assert.equal(run('AreaRepository.all.length'),2035);
+  assert.equal(new Set(report.questions.map(q=>q.id)).size,2035);
+  assert.equal(report.classified+report.pending,2035);
   assert.equal(run('AreaRepository.pending().length'),report.pending);
   for (const area of Object.keys(report.distribution)) {
     assert.equal(run(`AreaRepository.filter({area:'${area}'}).length`),report.distribution[area]);

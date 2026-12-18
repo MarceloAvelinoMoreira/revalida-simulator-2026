@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0a0e1a">
+  <title>Hardwork · Resumos de MG · REVALIDDA</title>
+  <link rel="icon" href="assets/brain-icon-192.png">
+  <link rel="stylesheet" href="css/trilhas.css?v=4">
+  <link rel="stylesheet" href="css/trilhas-book.css?v=2">
+  <script defer src="js/trilhas-format.js?v=1"></script>
+  <script defer src="js/trilhas.js?v=4"></script>
+</head>
+<body>
+  <header class="study-header"><a href="../index.html">← Voltar ao REVALIDDA</a><span>REVALIDDA · Estudos</span></header>
+  <main>
+    <section class="intro"><h1>Hardwork — Resumos de MG</h1><p>Escolha uma das oito trilhas para estudar os resumos em formato de livro e acessar a aula em vídeo no início de cada capítulo. Sua leitura fica salva neste navegador.</p><p class="source">Material organizado por Márcio Gondim com base nas aulas Hardwork Medicina · 2026. Autoria e organização original preservadas. O catálogo reúne 288 temas e os links das aulas correspondentes.</p></section>
+    <p id="status" role="status">Carregando as trilhas…</p>
+    <button id="resume" hidden type="button">Retomar minha leitura</button>
+    <section id="catalog" aria-label="Escolha sua trilha"></section>
+    <section id="reader" hidden aria-labelledby="reader-title">
+      <div class="reader-top"><button id="catalog-back" type="button">← Todas as trilhas</button><h2 id="reader-title" tabindex="-1"></h2></div>
+      <details class="book-search"><summary>Buscar no livro</summary><form id="search-form" role="search"><label for="search">Buscar nesta trilha</label><div class="search-row"><input id="search" type="search" placeholder="Ex.: anemia, tratamento, pré-natal" maxlength="150"><button type="submit">Buscar</button><button id="clear" type="button" hidden>Limpar</button></div></form></details>
+      <p id="search-status" role="status"></p>
+      <div class="reading-layout"><nav aria-label="Páginas da trilha"><label for="page-select">Ir para a página do PDF</label><select id="page-select"></select><div id="page-list"></div></nav><div>
+        <div class="reading-tools" aria-label="Opções de leitura"><div><button id="text-mode" type="button" aria-pressed="true">Texto organizado</button><button id="pdf-mode" type="button" aria-pressed="false">Página original</button></div><label for="text-size">Tamanho do texto <select id="text-size"><option value="17">Normal</option><option value="19">Grande</option><option value="21">Maior</option></select></label></div>
+        <article id="page-content" aria-labelledby="page-title"><p id="page-number" class="source"></p><h3 id="page-title" tabindex="-1"></h3><div id="book-spread"><section id="page-text" class="book-paper" aria-label="Página do livro"></section><section id="page-facing" class="book-paper" aria-label="Página seguinte do livro" hidden></section></div><div id="pdf-view" hidden><p class="source">A página original preserva integralmente textos, tabelas, fórmulas e imagens. Se o navegador não exibir o documento, use o link abaixo para abri-lo.</p><iframe id="pdf-frame" title="Página original do material de estudo" loading="lazy"></iframe></div></article>
+        <div class="page-actions"><button id="prev" type="button">← Anterior</button><button id="mark" type="button" aria-pressed="false">Marcar como lida</button><button id="next" type="button">Próxima →</button></div>
+        <p id="save-status" role="status" class="source"></p>
+        <p class="source">O texto mantém o conteúdo do PDF; tabelas, diagramas e imagens podem perder a disposição na extração. Para consultá-los, abra a página original.</p><a id="original" href="assets/trilhas/original.pdf" target="_blank" rel="noopener">Abrir página no PDF original ↗</a>
+      </div></div>
+    </section>
+    <footer>Material de estudo organizado por Márcio Gondim, com base nas aulas Hardwork Medicina, conforme a apresentação do arquivo fornecido. Uso educacional gratuito. <a href="assets/trilhas/original.pdf#page=2" target="_blank" rel="noopener">Apresentação e créditos do original ↗</a></footer>
+  </main>
+</body>
+</html>

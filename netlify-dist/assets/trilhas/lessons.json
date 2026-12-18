@@ -1,0 +1,2903 @@
+{
+  "version": 1,
+  "basis": "Nomes e links observados na pasta compartilhada; trilha e ordem confrontadas com o sumário do PDF.",
+  "trails": {
+    "trilha-1": [
+      {
+        "id": "trilha-1-aula-1",
+        "topic": "Anemias",
+        "videoTitle": "HD - 001 -  HARDWORK - 100 ANEMIAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AF29QWiSpXxVoSt-tpvCsTU/HD%20-%20001%20-%20%20HARDWORK%20-%20100%20ANEMIAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 4,
+        "endPage": 6,
+        "sourceHeading": "Visão Geral das Anemias",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-2",
+        "topic": "DRGE (Doença do Refluxo Gastroesofágico)",
+        "videoTitle": "HD - 001 -  HARDWORK - 101 DRGE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AN0B21x2vZSU-Z20qQ9AXek/HD%20-%20001%20-%20%20HARDWORK%20-%20101%20DRGE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 7,
+        "endPage": 10,
+        "sourceHeading": "Doença do Refluxo Gastroesofágico (DRGE)",
+        "titleScore": 0.846
+      },
+      {
+        "id": "trilha-1-aula-3",
+        "topic": "Aleitamento Materno",
+        "videoTitle": "HD - 001 -  HARDWORK - 102 ALEITAMENTO MATERNO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ALa617d7pZoXItLmQNsFGNY/HD%20-%20001%20-%20%20HARDWORK%20-%20102%20ALEITAMENTO%20MATERNO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 11,
+        "endPage": 13,
+        "sourceHeading": "Aleitamento Materno",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-4",
+        "topic": "Úlcera Péptica",
+        "videoTitle": "HD - 001 -  HARDWORK - 103 ÚLCERA PÉPTICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AKZjUzJtmj0nhTUFP24p0AA/HD%20-%20001%20-%20%20HARDWORK%20-%20103%20%C3%9ALCERA%20P%C3%89PTICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 14,
+        "endPage": 17,
+        "sourceHeading": "Úlcera Péptica",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-5",
+        "topic": "Otite Média Aguda",
+        "videoTitle": "HD - 001 -  HARDWORK - 104 OTITE MÉDIA AGUDA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AExiDwStdEO5VkdE0S7UgY0/HD%20-%20001%20-%20%20HARDWORK%20-%20104%20OTITE%20M%C3%89DIA%20AGUDA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 18,
+        "endPage": 19,
+        "sourceHeading": "Otite Média Aguda (OMA)",
+        "titleScore": 0.909
+      },
+      {
+        "id": "trilha-1-aula-6",
+        "topic": "Rinossinusite",
+        "videoTitle": "HD - 001 -  HARDWORK - 105 RINOSSINUSITE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AO1J47NB8dUDDeP_OgOECAY/HD%20-%20001%20-%20%20HARDWORK%20-%20105%20RINOSSINUSITE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 20,
+        "endPage": 22,
+        "sourceHeading": "Rinossinusite",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-7",
+        "topic": "Diagnóstico da Gestação",
+        "videoTitle": "HD - 001 -  HARDWORK - 106 DIAGNÓSTICO DA GESTAÇÃO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AJ298YOF_wTYAphcb04x5zs/HD%20-%20001%20-%20%20HARDWORK%20-%20106%20DIAGN%C3%93STICO%20DA%20GESTA%C3%87%C3%83O.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 23,
+        "endPage": 26,
+        "sourceHeading": "Diagnóstico da Gestação e Modificações Fisiológicas do Organismo Materno",
+        "titleScore": 0.487
+      },
+      {
+        "id": "trilha-1-aula-8",
+        "topic": "Faringoamigdalite",
+        "videoTitle": "HD - 001 -  HARDWORK - 107 FARINGOAMIGDALITE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AK_fCgA1_Iu-7hpbHC2i76A/HD%20-%20001%20-%20%20HARDWORK%20-%20107%20FARINGOAMIGDALITE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 27,
+        "endPage": 29,
+        "sourceHeading": "Faringoamigdalite",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-9",
+        "topic": "Laringite",
+        "videoTitle": "HD - 001 -  HARDWORK - 108 LARINGITE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AAUsw7z1XoCmzl47J2X0KLw/HD%20-%20001%20-%20%20HARDWORK%20-%20108%20LARINGITE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 30,
+        "endPage": 32,
+        "sourceHeading": "Laringite",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-10",
+        "topic": "Asma",
+        "videoTitle": "HD - 001 -  HARDWORK - 109 ASMA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AIoMI36B8em1ouvy9nNvRcw/HD%20-%20001%20-%20%20HARDWORK%20-%20109%20ASMA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 33,
+        "endPage": 36,
+        "sourceHeading": "Asma",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-11",
+        "topic": "Cervicites e Uretrites",
+        "videoTitle": "HD - 001 -  HARDWORK - 110 CERVICITES E URETRITES.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ABIsnLJLDaM1St2BaV7Di_4/HD%20-%20001%20-%20%20HARDWORK%20-%20110%20CERVICITES%20E%20URETRITES.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 37,
+        "endPage": 38,
+        "sourceHeading": "Cervicites e Uretrites",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-12",
+        "topic": "Vulvovaginites",
+        "videoTitle": "HD - 001 -  HARDWORK - 111 VULVOVAGINITES.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AJZ21AFVcREJkYKTAEqugYE/HD%20-%20001%20-%20%20HARDWORK%20-%20111%20VULVOVAGINITES.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 39,
+        "endPage": 41,
+        "sourceHeading": "Vulvovaginites",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-13",
+        "topic": "Arboviroses",
+        "videoTitle": "HD - 001 -  HARDWORK - 112 ARBOVIROSES.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ADvZeQXQy6d9pjvoRB9gnHM/HD%20-%20001%20-%20%20HARDWORK%20-%20112%20ARBOVIROSES.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 42,
+        "endPage": 44,
+        "sourceHeading": "Arboviroses",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-14",
+        "topic": "DIP (Doença Inflamatória Pélvica)",
+        "videoTitle": "HD - 001 -  HARDWORK - 113 DIP.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AEvpzh1uGrRsDqDt4NLbVr8/HD%20-%20001%20-%20%20HARDWORK%20-%20113%20DIP.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 45,
+        "endPage": 47,
+        "sourceHeading": "Doença Inflamatória Pélvica (DIP)",
+        "titleScore": 0.864
+      },
+      {
+        "id": "trilha-1-aula-15",
+        "topic": "Asma Aguda",
+        "videoTitle": "HD - 001 -  HARDWORK - 114 ASMA AGUDA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AM850LaAz-Sg6szHBLmMHuE/HD%20-%20001%20-%20%20HARDWORK%20-%20114%20ASMA%20AGUDA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 48,
+        "endPage": 51,
+        "sourceHeading": "Asma Aguda (Crise de Asma)",
+        "titleScore": 0.667
+      },
+      {
+        "id": "trilha-1-aula-16",
+        "topic": "Meningite",
+        "videoTitle": "HD - 001 -  HARDWORK - 115 MENINGITE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ADRoWWI6bjOS71MI8nXpY9A/HD%20-%20001%20-%20%20HARDWORK%20-%20115%20MENINGITE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 52,
+        "endPage": 55,
+        "sourceHeading": "Meningite",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-17",
+        "topic": "Aborto / Abortamento",
+        "videoTitle": "HD - 001 -  HARDWORK - 116 ABORTO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ALN5Z9cYrK6oaRxzsQrHmpM/HD%20-%20001%20-%20%20HARDWORK%20-%20116%20ABORTO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 56,
+        "endPage": 59,
+        "sourceHeading": "Abortamento",
+        "titleScore": 0.786
+      },
+      {
+        "id": "trilha-1-aula-18",
+        "topic": "Doença Trofoblástica Gestacional",
+        "videoTitle": "HD - 001 -  HARDWORK - 117 DOENÇA TROFOBLÁSTICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AG6zGzevD6qonofG5x0U5kU/HD%20-%20001%20-%20%20HARDWORK%20-%20117%20DOEN%C3%87A%20TROFOBL%C3%81STICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 60,
+        "endPage": 62,
+        "sourceHeading": "Doença Trofoblástica Gestacional (DTG)",
+        "titleScore": 0.941
+      },
+      {
+        "id": "trilha-1-aula-19",
+        "topic": "Gestação Ectópica",
+        "videoTitle": "HD - 001 -  HARDWORK - 118 GESTAÇÃO ECTÓPICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ABClSxKpW2EG1_jxqzZSY5Q/HD%20-%20001%20-%20%20HARDWORK%20-%20118%20GESTA%C3%87%C3%83O%20ECT%C3%93PICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 63,
+        "endPage": 65,
+        "sourceHeading": "Gestação Ectópica",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-20",
+        "topic": "Apendicite Aguda",
+        "videoTitle": "HD - 001 -  HARDWORK - 119 APENDICITE AGUDA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AIfCtmwPbVBIlQv670Bc-eo/HD%20-%20001%20-%20%20HARDWORK%20-%20119%20APENDICITE%20AGUDA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 66,
+        "endPage": 69,
+        "sourceHeading": "Apendicite Aguda",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-21",
+        "topic": "Diverticulite Aguda",
+        "videoTitle": "HD - 001 -  HARDWORK - 120 DIVERTICULITE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ANKISz0jhsqzatTApM68oE8/HD%20-%20001%20-%20%20HARDWORK%20-%20120%20DIVERTICULITE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 70,
+        "endPage": 72,
+        "sourceHeading": "Diverticulite Aguda",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-22",
+        "topic": "Úlceras Genitais",
+        "videoTitle": "HD - 001 -  HARDWORK - 121 ÚLCERAS GENITAIS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AEESYvjTiZ7Kz0GIW4OGczc/HD%20-%20001%20-%20%20HARDWORK%20-%20121%20%C3%9ALCERAS%20GENITAIS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 73,
+        "endPage": 75,
+        "sourceHeading": "Úlceras Genitais",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-23",
+        "topic": "Cefaleias",
+        "videoTitle": "HD - 001 -  HARDWORK - 122 CEFALEIAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AG5VkkBvm7g5gIsgPJ80f-g/HD%20-%20001%20-%20%20HARDWORK%20-%20122%20CEFALEIAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 76,
+        "endPage": 79,
+        "sourceHeading": "Cefaleias",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-24",
+        "topic": "Anemias Megaloblásticas",
+        "videoTitle": "HD - 001 -  HARDWORK - 123 ANEMIAS MEGALOBLÁSTICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHUcDFBcew1wClxuYMEbA8E/HD%20-%20001%20-%20%20HARDWORK%20-%20123%20ANEMIAS%20MEGALOBL%C3%81STICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 80,
+        "endPage": 83,
+        "sourceHeading": "Anemias Megaloblásticas",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-25",
+        "topic": "Sífilis",
+        "videoTitle": "HD - 001 -  HARDWORK - 124 SÍFILIS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AMP8fLyGQ7jw0_7GRYWT8Vs/HD%20-%20001%20-%20%20HARDWORK%20-%20124%20S%C3%8DFILIS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 84,
+        "endPage": 86,
+        "sourceHeading": "Sífilis",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-26",
+        "topic": "Abdome Agudo Obstrutivo",
+        "videoTitle": "HD - 001 -  HARDWORK - 125 ABDOME AGUDO OBSTRUTIVO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AFR5REtIu1tfJMEAsjq3q04/HD%20-%20001%20-%20%20HARDWORK%20-%20125%20ABDOME%20AGUDO%20OBSTRUTIVO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 87,
+        "endPage": 90,
+        "sourceHeading": "Abdome Agudo Obstrutivo",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-27",
+        "topic": "Afecções do Tubo Digestivo na Infância",
+        "videoTitle": "HD - 001 -  HARDWORK - 126 AFECÇÕES DO TUBO DIGESTIVO NA INFÂNCIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ALw9RgbCk89VDhEzNc0r2Vk/HD%20-%20001%20-%20%20HARDWORK%20-%20126%20AFEC%C3%87%C3%95ES%20DO%20TUBO%20DIGESTIVO%20NA%20INF%C3%82NCIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 91,
+        "endPage": 94,
+        "sourceHeading": "Afecções do Tubo Digestivo na Infância (Cirurgia Pediátrica)",
+        "titleScore": 0.763
+      },
+      {
+        "id": "trilha-1-aula-28",
+        "topic": "Abdome Agudo Perfurativo",
+        "videoTitle": "HD - 001 -  HARDWORK - 127 ABDOME AGUDO PERFURATIVO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AKMp_gxo7sx-qaXF9knq6Q0/HD%20-%20001%20-%20%20HARDWORK%20-%20127%20ABDOME%20AGUDO%20PERFURATIVO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 95,
+        "endPage": 97,
+        "sourceHeading": "Abdome Agudo Perfurativo",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-29",
+        "topic": "Violência Sexual",
+        "videoTitle": "HD - 001 -  HARDWORK - 128 VIOLÊNCIA SEXUAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOb0IGip2haa_8e6A_VMK3M/HD%20-%20001%20-%20%20HARDWORK%20-%20128%20VIOL%C3%8ANCIA%20SEXUAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 98,
+        "endPage": 100,
+        "sourceHeading": "Violência Sexual",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-1-aula-30",
+        "topic": "Abdome Agudo Vascular",
+        "videoTitle": "HD - 001 -  HARDWORK - 129 ABDOME AGUDO VASCULAR.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AM6XgYboi4reIIY295CrCRU/HD%20-%20001%20-%20%20HARDWORK%20-%20129%20ABDOME%20AGUDO%20VASCULAR.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 101,
+        "endPage": 103,
+        "sourceHeading": "Abdome Agudo Vascular",
+        "titleScore": 1.0
+      }
+    ],
+    "trilha-2": [
+      {
+        "id": "trilha-2-aula-1",
+        "topic": "Anafilaxia (Reação de hipersensibilidade aguda e manejo de emergência)",
+        "videoTitle": "HD - 002 - HARDWORK - 100 ANAFILAXIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AAzvCvauvY16aJJAk0gVjv0/HD%20-%20002%20-%20HARDWORK%20-%20100%20ANAFILAXIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 106,
+        "endPage": 109,
+        "sourceHeading": "ANAFILAXIA",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-2",
+        "topic": "Anemia de Doença Crônica (Fisiopatologia inflamatória e diagnóstico diferencial)",
+        "videoTitle": "HD - 002 - HARDWORK - 101 ANEMIA DE DOENÇA CRÔNICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AK2BG6AcpTGd-NjGNdf7f8I/HD%20-%20002%20-%20HARDWORK%20-%20101%20ANEMIA%20DE%20DOEN%C3%87A%20CR%C3%94NICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 110,
+        "endPage": 112,
+        "sourceHeading": "ANEMIA DE DOENÇA CRÔNICA",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-3",
+        "topic": "Anemia Ferropriva (Investigação da deficiência de ferro e tratamento)",
+        "videoTitle": "HD - 002 - HARDWORK - 102 ANEMIA FERROPRIVA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AGZ2xuiwYJxrddf4TYeE9iY/HD%20-%20002%20-%20HARDWORK%20-%20102%20ANEMIA%20FERROPRIVA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 113,
+        "endPage": 116,
+        "sourceHeading": "ANEMIA FERROPRIV A",
+        "titleScore": 0.968
+      },
+      {
+        "id": "trilha-2-aula-4",
+        "topic": "Doenças Exantemáticas na Pediatria (Exantemas clássicos da infância e diagnóstico diferencial)",
+        "videoTitle": "HD - 002 - HARDWORK - 103 DOENÇAS EXANTEMÁTICAS - PED.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AIpQ9WnnYKBOIgmtC5TsoaI/HD%20-%20002%20-%20HARDWORK%20-%20103%20DOEN%C3%87AS%20EXANTEM%C3%81TICAS%20-%20PED.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 117,
+        "endPage": 120,
+        "sourceHeading": "DOENÇAS EXANTEMÁTICAS NA PEDIATRIA",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-5",
+        "topic": "Pré-Natal (Rotina de consultas, rastreamentos e exames gestacionais)",
+        "videoTitle": "HD - 002 - HARDWORK - 104 PRÉ-NATAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AG7gYILj7ONtYQCV3-kP6Is/HD%20-%20002%20-%20HARDWORK%20-%20104%20PR%C3%89-NATAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 121,
+        "endPage": 125,
+        "sourceHeading": "ASSISTÊNCIA PRÉ-NATAL",
+        "titleScore": 0.593
+      },
+      {
+        "id": "trilha-2-aula-6",
+        "topic": "Diabetes (Diagnóstico, fisiopatologia e critérios de rastreamento)",
+        "videoTitle": "HD - 002 - HARDWORK - 105 DIABETES.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ANdAL8xzyoID1krNk0FpH9Y/HD%20-%20002%20-%20HARDWORK%20-%20105%20DIABETES.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 126,
+        "endPage": 130,
+        "sourceHeading": "DIABETES – CONCEITOS",
+        "titleScore": 0.64
+      },
+      {
+        "id": "trilha-2-aula-7",
+        "topic": "Diabetes Tratamento 01 (Uso de antidiabéticos orais e metas terapêuticas iniciais)",
+        "videoTitle": "HD - 002 - HARDWORK - 106 DIABETES TRATAMENTO 01.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AKpLN-bjV2ZwKApbN_lJ4uo/HD%20-%20002%20-%20HARDWORK%20-%20106%20DIABETES%20TRATAMENTO%2001.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 131,
+        "endPage": 132,
+        "sourceHeading": "DIABETES – TRATAMENTO INSULÍNICO",
+        "titleScore": 0.75
+      },
+      {
+        "id": "trilha-2-aula-8",
+        "topic": "Diabetes Tratamento 02 (Esquemas de insulinização e manejos avançados)",
+        "videoTitle": "HD - 002 - HARDWORK - 107 DIABETES TRATAMENTO 02.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AE1A26PU8YimvVuRYOYLg1U/HD%20-%20002%20-%20HARDWORK%20-%20107%20DIABETES%20TRATAMENTO%2002.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 133,
+        "endPage": 137,
+        "sourceHeading": "DIABETES – TRATAMENTO NÃO INSULÍNICO",
+        "titleScore": 0.706
+      },
+      {
+        "id": "trilha-2-aula-9",
+        "topic": "Tuberculose 01 (Apresentações clínicas, diagnóstico e exames de triagem)",
+        "videoTitle": "HD - 002 - HARDWORK - 108 TUBERCULOSE 01.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AMChLPrN5ct-t4BlqpusVeM/HD%20-%20002%20-%20HARDWORK%20-%20108%20TUBERCULOSE%2001.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 138,
+        "endPage": 143,
+        "sourceHeading": "TUBERCULOSE",
+        "titleScore": 0.917
+      },
+      {
+        "id": "trilha-2-aula-10",
+        "topic": "Tuberculose 02 (Esquemas terapêuticos, efeitos colaterais e manejo de resistência)",
+        "videoTitle": "HD - 002 - HARDWORK - 109 TUBERCULOSE 02.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOjO8jStNzZlpoNvX_vyKZ0/HD%20-%20002%20-%20HARDWORK%20-%20109%20TUBERCULOSE%2002.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 144,
+        "endPage": 146,
+        "sourceHeading": "TUBERCULOSE LATENTE",
+        "titleScore": 0.71
+      },
+      {
+        "id": "trilha-2-aula-11",
+        "topic": "Pré-Eclâmpsia e Síndromes Hipertensivas (Classificação das desordens hipertensivas na gestação)",
+        "videoTitle": "HD - 002 - HARDWORK - 110 PRÉ-ECLAMPSIA E SIND HAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AKlxkejOA13LpQ70GDUActQ/HD%20-%20002%20-%20HARDWORK%20-%20110%20PR%C3%89-ECLAMPSIA%20E%20SIND%20HAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 147,
+        "endPage": 150,
+        "sourceHeading": "HAS NA GESTAÇÃO",
+        "titleScore": 0.49
+      },
+      {
+        "id": "trilha-2-aula-12",
+        "topic": "Pré-Eclâmpsia (Fisiopatologia, profilaxia, critérios de gravidade e tratamento definitivo)",
+        "videoTitle": "HD - 002 - HARDWORK - 111 PRÉ-ECLAMPSIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ABMTD5zS2H4u1C_PosS8pbA/HD%20-%20002%20-%20HARDWORK%20-%20111%20PR%C3%89-ECLAMPSIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 151,
+        "endPage": 154,
+        "sourceHeading": "ECLÂMPSIA",
+        "titleScore": 0.857
+      },
+      {
+        "id": "trilha-2-aula-13",
+        "topic": "Pneumonia Adquirida na Comunidade (PAC) (Estratificação de risco [CURB-65] e antibioticoterapia)",
+        "videoTitle": "HD - 002 - HARDWORK - 112 PAC.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AEpY3BYbISlis7_pNxeoCwQ/HD%20-%20002%20-%20HARDWORK%20-%20112%20PAC.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 155,
+        "endPage": 159,
+        "sourceHeading": "PNEUMONIA ADQUIRIDA NA COMUNIDADE",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-14",
+        "topic": "Derrame Parapneumônico (Classificação do derrame pleural em simples, complicado e empiema)",
+        "videoTitle": "HD - 002 - HARDWORK - 113 DERRAME PARAPNEUMÔNICO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AAiTnvj-DGGYzhnL2G8e8l0/HD%20-%20002%20-%20HARDWORK%20-%20113%20DERRAME%20PARAPNEUM%C3%94NICO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 160,
+        "endPage": 162,
+        "sourceHeading": "DERRAME PLEURAL",
+        "titleScore": 0.571
+      },
+      {
+        "id": "trilha-2-aula-15",
+        "topic": "Diabetes Complicações (Complicações microvasculares [retinopatia, nefropatia, neuropatia] e macrovasculares)",
+        "videoTitle": "HD - 002 - HARDWORK - 114 DIABETES COMPLICAÇÕES.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AIjoGv1TRsT1r2R89BXFk5Q/HD%20-%20002%20-%20HARDWORK%20-%20114%20DIABETES%20COMPLICA%C3%87%C3%95ES.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 163,
+        "endPage": 167,
+        "sourceHeading": "COMPLICAÇÕES DA DIABETES",
+        "titleScore": 0.6
+      },
+      {
+        "id": "trilha-2-aula-16",
+        "topic": "Atendimento Inicial ao Trauma (Protocolo do ABCDE do ATLS)",
+        "videoTitle": "HD - 002 - HARDWORK - 115 ATENDIMENTO INICIAL AO TRAUMA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AE4hAVz4r_kjvQhMyECshAE/HD%20-%20002%20-%20HARDWORK%20-%20115%20ATENDIMENTO%20INICIAL%20AO%20TRAUMA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 168,
+        "endPage": 172,
+        "sourceHeading": "ATENDIMENTO INICIAL AO TRAUMA",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-17",
+        "topic": "Colelitíase (Quadro clínico, diagnóstico por imagem e indicações de colecistectomia)",
+        "videoTitle": "HD - 002 - HARDWORK - 116 COLELITÍASE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ACPD8J5A6z4EMHOJy-w4d38/HD%20-%20002%20-%20HARDWORK%20-%20116%20COLELIT%C3%8DASE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 173,
+        "endPage": 177,
+        "sourceHeading": "COLELITÍASE",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-18",
+        "topic": "Colangite (Tríade de Charcot, Pêntade de Reynolds e desobstrução de vias biliares)",
+        "videoTitle": "HD - 002 - HARDWORK - 117 COLANGITE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ANsIFRG1vnLhKlydJUxL5PE/HD%20-%20002%20-%20HARDWORK%20-%20117%20COLANGITE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 178,
+        "endPage": 181,
+        "sourceHeading": "COLANGITE",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-19",
+        "topic": "Diarreia (Manejo de quadros agudos e crônicos, hidratação e indicações de antibiótico)",
+        "videoTitle": "HD - 002 - HARDWORK - 118 DIARREIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOwyjN8lnRVShxWNReiwBK0/HD%20-%20002%20-%20HARDWORK%20-%20118%20DIARREIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 182,
+        "endPage": 186,
+        "sourceHeading": "DIARREIA",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-20",
+        "topic": "Trauma de Tórax (Pneumotórax, hemotórax, tórax instável e tamponamento cardíaco)",
+        "videoTitle": "HD - 002 - HARDWORK - 119 TRUMA DE TÓRAX.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AL8cBPA_qKtwzcyvETjAxto/HD%20-%20002%20-%20HARDWORK%20-%20119%20TRUMA%20DE%20T%C3%93RAX.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 187,
+        "endPage": 191,
+        "sourceHeading": "TRAUMA DE TÓRAX",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-21",
+        "topic": "Trauma Abdominal (Traumas penetrantes e contundentes, conduta e indicações cirúrgicas)",
+        "videoTitle": "HD - 002 - HARDWORK - 120 TRAUMA ADBOMINAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHc7MJpK7fG5ZL4HJwMO3wU/HD%20-%20002%20-%20HARDWORK%20-%20120%20TRAUMA%20ADBOMINAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 192,
+        "endPage": 194,
+        "sourceHeading": "TRAUMA DE ABDOME",
+        "titleScore": 0.815
+      },
+      {
+        "id": "trilha-2-aula-22",
+        "topic": "Parasitoses (Parasitoses intestinais mais frequentes, diagnóstico e tratamento)",
+        "videoTitle": "HD - 002 - HARDWORK - 121 PARASITOSES.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ACxtd5fuaDqLr9XdpBvk7kM/HD%20-%20002%20-%20HARDWORK%20-%20121%20PARASITOSES.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 195,
+        "endPage": 200,
+        "sourceHeading": "PARASITOSES",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-23",
+        "topic": "DPOC (Diagnóstico espirométrico e classificação GOLD de estabilidade)",
+        "videoTitle": "HD - 002 - HARDWORK - 122 DPOC.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/APRpsOZ8gmRo07HiGZ3N6Qw/HD%20-%20002%20-%20HARDWORK%20-%20122%20DPOC.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 201,
+        "endPage": 206,
+        "sourceHeading": "DPOC",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-24",
+        "topic": "DPOC Exacerbações (Critérios de Anthonisen, tripé terapêutico e indicações de VNI)",
+        "videoTitle": "HD - 002 - HARDWORK - 123 DPOC EXARCEBAÇÕES.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AGFGhqRe-kqPiyjagGaYD5U/HD%20-%20002%20-%20HARDWORK%20-%20123%20DPOC%20EXARCEBA%C3%87%C3%95ES.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 207,
+        "endPage": 210,
+        "sourceHeading": "DPOC EXACERBADA",
+        "titleScore": 0.8
+      },
+      {
+        "id": "trilha-2-aula-25",
+        "topic": "Artrites Infecciosas (Artrite séptica bacteriana e diferenciação gonocócica vs. não gonocócica)",
+        "videoTitle": "HD - 002 - HARDWORK - 124 ARTRITES INFECCIOSAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AALvJeSPDNtRAFa7FkOnV1g/HD%20-%20002%20-%20HARDWORK%20-%20124%20ARTRITES%20INFECCIOSAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 211,
+        "endPage": 214,
+        "sourceHeading": "ARTRITES INFECCIOSAS",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-26",
+        "topic": "Gota (Fisiopatologia do monourato de sódio, crise aguda e manejo de intercrise)",
+        "videoTitle": "HD - 002 - HARDWORK - 126 GOTA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOWEd3C4n3yCN9Otyqg5nZQ/HD%20-%20002%20-%20HARDWORK%20-%20126%20GOTA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 215,
+        "endPage": 218,
+        "sourceHeading": "GOTA",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-27",
+        "topic": "Desnutrição (Classificação antropométrica, Marasmo vs. Kwashiorkor e protocolo da OMS)",
+        "videoTitle": "HD - 002 - HARDWORK - 127 DESNUTRIÇÃO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AM0C4UxJ2c0QdiVaWz1dO5M/HD%20-%20002%20-%20HARDWORK%20-%20127%20DESNUTRI%C3%87%C3%83O.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 219,
+        "endPage": 222,
+        "sourceHeading": "DESNUTRIÇÃO",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-28",
+        "topic": "Obesidade na Infância (Classificação por Escore Z do IMC, rastreio de comorbidades e MEV)",
+        "videoTitle": "HD - 002 - HARDWORK - 128 OBESIDADE NA INFÂNCIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AEMPOK7cNcBEdSjDlsklRo4/HD%20-%20002%20-%20HARDWORK%20-%20128%20OBESIDADE%20NA%20INF%C3%82NCIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 223,
+        "endPage": 225,
+        "sourceHeading": "OBESIDADE INFANTIL",
+        "titleScore": 0.882
+      },
+      {
+        "id": "trilha-2-aula-29",
+        "topic": "TCE e Trauma Raquimedular (TRM) (Glasgow, hematomas, lesões medulares e critérios do colar cervical)",
+        "videoTitle": "HD - 002 - HARDWORK - 129 TCE E TRAUMA RAQUIMEDULAR.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ADjK67bBq2qrpfSVzNG_dJU/HD%20-%20002%20-%20HARDWORK%20-%20129%20TCE%20E%20TRAUMA%20RAQUIMEDULAR.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 226,
+        "endPage": 231,
+        "sourceHeading": "TCE",
+        "titleScore": 0.397
+      },
+      {
+        "id": "trilha-2-aula-30",
+        "topic": "Sangramentos da Segunda Metade (DPP, Placenta Prévia, Acretismo, Rotura Uterina e de Vasa Prévia)",
+        "videoTitle": "HD - 002 - HARDWORK - 130 SANGRAMENTOS DA SEGUNDA METADE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/APmj-Tam8YFxwizypurlXJo/HD%20-%20002%20-%20HARDWORK%20-%20130%20SANGRAMENTOS%20DA%20SEGUNDA%20METADE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 232,
+        "endPage": 237,
+        "sourceHeading": "SANGRAMENTOS DA SEGUNDA METADE DA GESTAÇÃO",
+        "titleScore": 0.862
+      },
+      {
+        "id": "trilha-2-aula-31",
+        "topic": "Pancreatite Aguda (Diagnóstico, etiologia biliar/alcoólica, enzimas e escores de gravidade)",
+        "videoTitle": "HD - 002 - HARDWORK - 131 PANCREATITE AGUDA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AKhvSBYOR-_Rnjt-KxMutOQ/HD%20-%20002%20-%20HARDWORK%20-%20131%20PANCREATITE%20AGUDA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 238,
+        "endPage": 242,
+        "sourceHeading": "PANCREATITE AGUDA",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-32",
+        "topic": "Pancreatite Tratamento (Suporte clínico, nutrição enteral precoce e manejo de complicações locais)",
+        "videoTitle": "HD - 002 - HARDWORK - 132 PANCREATITE TRATAMENTO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AMKR9YPbujZLTk_ZsqZVyEk/HD%20-%20002%20-%20HARDWORK%20-%20132%20PANCREATITE%20TRATAMENTO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 243,
+        "endPage": 246,
+        "sourceHeading": "PANCREATITE TRATAMENTO",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-33",
+        "topic": "Artrite Reumatoide (Padrão de sinovite simétrica, manifestações extra- articulares e DMARDs)",
+        "videoTitle": "HD - 002 - HARDWORK - 133 - ARTRITE REUMATOIDE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/APwTP1L6HB5dV615bwyRiXc/HD%20-%20002%20-%20HARDWORK%20-%20133%20-%20ARTRITE%20REUMATOIDE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 247,
+        "endPage": 251,
+        "sourceHeading": "ARTRITE REUMATOIDE",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-34",
+        "topic": "Hipertensão Arterial Sistêmica (HAS) (Critérios diagnósticos, técnicas de aferição e drogas de 1ª linha)",
+        "videoTitle": "HD - 002 - HARDWORK - 134 - HAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AMWaEN8AqtXBraPn12Ix12U/HD%20-%20002%20-%20HARDWORK%20-%20134%20-%20HAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 252,
+        "endPage": 259,
+        "sourceHeading": "HAS",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-35",
+        "topic": "Crise Hipertensiva (Urgência vs. Emergência, encefalopatia e uso de Nitroprussiato vs. Nitroglicerina)",
+        "videoTitle": "HD - 002 - HARDWORK - 135 CRISE HIPERTENSIVA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AKUWPTfC7GkU5IXOLHBI5_E/HD%20-%20002%20-%20HARDWORK%20-%20135%20CRISE%20HIPERTENSIVA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 260,
+        "endPage": 263,
+        "sourceHeading": "CRISE HIPERTENSIV A",
+        "titleScore": 0.97
+      },
+      {
+        "id": "trilha-2-aula-36",
+        "topic": "Atenção Básica - Atributos (Atributos essenciais e derivados, genograma, ecomapa e MCCP)",
+        "videoTitle": "HD - 002 - HARDWORK - 136 ATENÇÃO BÁSICA - ATRIBUTOS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AP9R-JZJtJv6U1w_G7uCFrY/HD%20-%20002%20-%20HARDWORK%20-%20136%20ATEN%C3%87%C3%83O%20B%C3%81SICA%20-%20ATRIBUTOS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 264,
+        "endPage": 269,
+        "sourceHeading": "ATENÇÃO BÁSICA",
+        "titleScore": 0.743
+      },
+      {
+        "id": "trilha-2-aula-37",
+        "topic": "Puericultura (Crescimento, marcos do desenvolvimento neuropsicomotor e puberdade)",
+        "videoTitle": "HD - 002 - HARDWORK - 137 PUERICULTURA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ANnDVgi6YdP5q051FNRusH0/HD%20-%20002%20-%20HARDWORK%20-%20137%20PUERICULTURA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 270,
+        "endPage": 274,
+        "sourceHeading": "PUERICULTURA",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-2-aula-38",
+        "topic": "Abdômen Agudo Hemorrágico (Etiologias ginecológicas/vasculares, sinais de Kehr/Danforth e condutas)",
+        "videoTitle": "HD - 002 - HARDWORK - 138 ABD AGUDO HEMORRÁGICO HEMORRÁGICO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AJv9zi0WnoW1wJB5i2-Kzcc/HD%20-%20002%20-%20HARDWORK%20-%20138%20ABD%20AGUDO%20HEMORR%C3%81GICO%20HEMORR%C3%81GICO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 275,
+        "endPage": 278,
+        "sourceHeading": "ABDOME AGUDO HEMORRÁGICO",
+        "titleScore": 0.978
+      },
+      {
+        "id": "trilha-2-aula-39",
+        "topic": "Hérnias de Parede Abdominal (Anatomia inguinal, classificação de Nyhus, epônimos e técnicas com/sem tela)",
+        "videoTitle": "HD - 002 - HARDWORK - 139 HERNIAS DE PAREDE ABD.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AGKtkLuFMXjGvnXQtN0BZ-c/HD%20-%20002%20-%20HARDWORK%20-%20139%20HERNIAS%20DE%20PAREDE%20ABD.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 279,
+        "endPage": 285,
+        "sourceHeading": "HÉRNIAS",
+        "titleScore": 0.609
+      },
+      {
+        "id": "trilha-2-aula-40",
+        "topic": "HAS Secundária (Estenose renal, hiperaldosteronismo, feocromocitoma, apneia e coartação)",
+        "videoTitle": "HD - 002 - HARDWORK - 140 HAS SECUNDÁRIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ACDpQ0gmTCL0908NE-TmM2g/HD%20-%20002%20-%20HARDWORK%20-%20140%20HAS%20SECUND%C3%81RIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 286,
+        "endPage": 292,
+        "sourceHeading": "HAS SECUNDÁRIA",
+        "titleScore": 1.0
+      }
+    ],
+    "trilha-3": [
+      {
+        "id": "trilha-3-aula-1",
+        "topic": "Doença Celíaca",
+        "videoTitle": "HD - 003 - HARDWORK - 100 D CELÍACA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOreKL6JWkwWI7EL0AIBUmM/HD%20-%20003%20-%20HARDWORK%20-%20100%20D%20CEL%C3%8DACA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 295,
+        "endPage": 297,
+        "sourceHeading": "Doença Celíaca",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-2",
+        "topic": "Síndrome Coronariana Aguda (SCA)",
+        "videoTitle": "HD - 003 - HARDWORK - 101 SINDROME CORONARIANA AGUDA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOzKU-RUHXfyVxdwDWsuAvw/HD%20-%20003%20-%20HARDWORK%20-%20101%20SINDROME%20CORONARIANA%20AGUDA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 298,
+        "endPage": 302,
+        "sourceHeading": "Síndrome Coronariana Aguda (SCA)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-3",
+        "topic": "Hemorragia Digestiva Alta (HDA) – Parte 1",
+        "videoTitle": "HD - 003 - HARDWORK - 103 HDA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AL78m3Nqwxu3bZGY9VYqDOY/HD%20-%20003%20-%20HARDWORK%20-%20103%20HDA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 303,
+        "endPage": 307,
+        "sourceHeading": "Hemorragia Digestiva Alta (HDA)",
+        "titleScore": 0.981
+      },
+      {
+        "id": "trilha-3-aula-4",
+        "topic": "Hemorragia Digestiva Alta (HDA) – Parte 2",
+        "videoTitle": "HD - 003 - HARDWORK - 104 HDA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHdSzcy-uiIMdbt6HVEWINI/HD%20-%20003%20-%20HARDWORK%20-%20104%20HDA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 308,
+        "endPage": 311,
+        "sourceHeading": "HDA – Causas Não Varicosas e Não Ulcerosas",
+        "titleScore": 0.979
+      },
+      {
+        "id": "trilha-3-aula-5",
+        "topic": "Ciclo Menstrual",
+        "videoTitle": "HD - 003 - HARDWORK - 105 CICLO MENSTRUAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AFctSK7RLw06eIfJr7bd0vY/HD%20-%20003%20-%20HARDWORK%20-%20105%20CICLO%20MENSTRUAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 312,
+        "endPage": 315,
+        "sourceHeading": "Fisiologia do Ciclo Menstrual",
+        "titleScore": 0.737
+      },
+      {
+        "id": "trilha-3-aula-6",
+        "topic": "Síndrome Pré-Menstrual (SPM)",
+        "videoTitle": "HD - 003 - HARDWORK - 106 SIND PRE MENSTRUAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AE_lZEWL7kxBrEpmUPEgQH0/HD%20-%20003%20-%20HARDWORK%20-%20106%20SIND%20PRE%20MENSTRUAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 316,
+        "endPage": 319,
+        "sourceHeading": "Síndrome Pré-Menstrual (SPM) e Dismenorreia Primária",
+        "titleScore": 0.6
+      },
+      {
+        "id": "trilha-3-aula-7",
+        "topic": "Diabetes Gestacional",
+        "videoTitle": "HD - 003 - HARDWORK - 107 DIABETES GESTACIONAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AJY6cc23gThuaRbe96W5RKI/HD%20-%20003%20-%20HARDWORK%20-%20107%20DIABETES%20GESTACIONAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 320,
+        "endPage": 324,
+        "sourceHeading": "Diabetes na Gestação",
+        "titleScore": 0.857
+      },
+      {
+        "id": "trilha-3-aula-8",
+        "topic": "Sepse",
+        "videoTitle": "HD - 003 - HARDWORK - 108 SEPSE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AP9Zrgrre7UMuBqDLePqOlo/HD%20-%20003%20-%20HARDWORK%20-%20108%20SEPSE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 325,
+        "endPage": 328,
+        "sourceHeading": "Sepse e Choque Séptico",
+        "titleScore": 0.435
+      },
+      {
+        "id": "trilha-3-aula-9",
+        "topic": "Planejamento Familiar",
+        "videoTitle": "HD - 003 - HARDWORK - 109 PLANEJAMENTO FAMILIAR.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AFkh2DTMO-h12w4Vp6AeLMg/HD%20-%20003%20-%20HARDWORK%20-%20109%20PLANEJAMENTO%20FAMILIAR.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 329,
+        "endPage": 335,
+        "sourceHeading": "Planejamento Familiar e Métodos Contraceptivos",
+        "titleScore": 0.656
+      },
+      {
+        "id": "trilha-3-aula-10",
+        "topic": "Amenorreia Primária",
+        "videoTitle": "HD - 003 - HARDWORK - 110 AMENORREIA PRIMÁRIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AMtxr-_IBlojBOrFnWiNMfs/HD%20-%20003%20-%20HARDWORK%20-%20110%20AMENORREIA%20PRIM%C3%81RIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 336,
+        "endPage": 340,
+        "sourceHeading": "Amenorréia Primária",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-11",
+        "topic": "Amenorreia Secundária",
+        "videoTitle": "HD - 003 - HARDWORK - 111 AMENORREIA SECUNDÁRIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AO8xdvKY_eUT8W-pXC-dxzo/HD%20-%20003%20-%20HARDWORK%20-%20111%20AMENORREIA%20SECUND%C3%81RIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 341,
+        "endPage": 345,
+        "sourceHeading": "Amenorréia Secundária",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-12",
+        "topic": "Processo Saúde-Doença",
+        "videoTitle": "HD - 003 - HARDWORK - 112 PROCESSO SAÚDE DOENÇA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AC-4hTF3qnb3tnFXVB5jvbo/HD%20-%20003%20-%20HARDWORK%20-%20112%20PROCESSO%20SA%C3%9ADE%20DOEN%C3%87A.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 346,
+        "endPage": 349,
+        "sourceHeading": "Processo Saúde-Doença",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-13",
+        "topic": "Maus-Tratos (Violência e Abuso)",
+        "videoTitle": "HD - 003 - HARDWORK - 113 MAUS TRATOS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ABy3L_Z2EwKmNxCtfqLK_ww/HD%20-%20003%20-%20HARDWORK%20-%20113%20MAUS%20TRATOS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 350,
+        "endPage": 352,
+        "sourceHeading": "Maus-Tratos na Infância e Adolescência",
+        "titleScore": 0.63
+      },
+      {
+        "id": "trilha-3-aula-14",
+        "topic": "Delirium",
+        "videoTitle": "HD - 003 - HARDWORK - 114 DELIRIUM.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AFgjPHmsmrJmKfzAnw-2IyU/HD%20-%20003%20-%20HARDWORK%20-%20114%20DELIRIUM.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 353,
+        "endPage": 356,
+        "sourceHeading": "Delirium",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-15",
+        "topic": "Demências",
+        "videoTitle": "HD - 003 - HARDWORK - 115 DEMÊNCIAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AN9PXOKy3xS9PvOJOkBBLAQ/HD%20-%20003%20-%20HARDWORK%20-%20115%20DEM%C3%8ANCIAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 357,
+        "endPage": 360,
+        "sourceHeading": "Síndromes Demenciais",
+        "titleScore": 0.947
+      },
+      {
+        "id": "trilha-3-aula-16",
+        "topic": "Declaração de Óbito",
+        "videoTitle": "HD - 003 - HARDWORK - 116 DECLARAÇÃO DE ÓBITO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ACwMSTeYejEJEFqTefABZSI/HD%20-%20003%20-%20HARDWORK%20-%20116%20DECLARA%C3%87%C3%83O%20DE%20%C3%93BITO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 361,
+        "endPage": 364,
+        "sourceHeading": "Declaração de Óbito (DO)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-17",
+        "topic": "Infecção do Trato Urinário (ITU)",
+        "videoTitle": "HD - 003 - HARDWORK - 117 ITU.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AC6mO_z3IqCNSVIJokArQ_o/HD%20-%20003%20-%20HARDWORK%20-%20117%20ITU.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 365,
+        "endPage": 368,
+        "sourceHeading": "Infecção do Trato Urinário (ITU)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-18",
+        "topic": "Assistência Clínica ao Parto",
+        "videoTitle": "HD - 003 - HARDWORK - 118 ASSISTÊNCIA CLÍNICA AO PARTO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/APA-3TTM7xTz0jVF1roCJBA/HD%20-%20003%20-%20HARDWORK%20-%20118%20ASSIST%C3%8ANCIA%20CL%C3%8DNICA%20AO%20PARTO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 369,
+        "endPage": 372,
+        "sourceHeading": "Assistência Clínica ao Parto",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-19",
+        "topic": "Mecanismo de Parto",
+        "videoTitle": "HD - 003 - HARDWORK - 119 MEC DE PARTO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AFL7drWQd6EicmChhlp9aWs/HD%20-%20003%20-%20HARDWORK%20-%20119%20MEC%20DE%20PARTO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 373,
+        "endPage": 375,
+        "sourceHeading": "Mecanismo de Parto",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-20",
+        "topic": "Tireotoxicose",
+        "videoTitle": "HD - 003 - HARDWORK - 120 TIREOTOXICOSE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHoRmPzu3qdC3tN0FlohMGk/HD%20-%20003%20-%20HARDWORK%20-%20120%20TIREOTOXICOSE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 376,
+        "endPage": 382,
+        "sourceHeading": "Tireotoxicose",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-21",
+        "topic": "Hipotireoidismo",
+        "videoTitle": "HD - 003 - HARDWORK - 121 HIPOTIREOIDISMO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ABdmA9r8wFC-TX7_AV-86As/HD%20-%20003%20-%20HARDWORK%20-%20121%20HIPOTIREOIDISMO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 383,
+        "endPage": 387,
+        "sourceHeading": "Hipotireoidismo",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-22",
+        "topic": "Doença Inflamatória Intestinal (DII)",
+        "videoTitle": "HD - 003 - HARDWORK - 122 DII.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AMR8Sj1dljzAg6XxkQhz9Xg/HD%20-%20003%20-%20HARDWORK%20-%20122%20DII.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 388,
+        "endPage": 392,
+        "sourceHeading": "Doenças Inflamatórias Intestinais (DII)",
+        "titleScore": 0.923
+      },
+      {
+        "id": "trilha-3-aula-23",
+        "topic": "Suicídio",
+        "videoTitle": "HD - 003 - HARDWORK - 123 SUICÍDIO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AEPgOz1ZKjEadbELoZSAdO8/HD%20-%20003%20-%20HARDWORK%20-%20123%20SUIC%C3%8DDIO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 393,
+        "endPage": 396,
+        "sourceHeading": "Abordagem ao Paciente com Risco de Suicídio",
+        "titleScore": 0.372
+      },
+      {
+        "id": "trilha-3-aula-24",
+        "topic": "Transtorno de Ansiedade",
+        "videoTitle": "HD - 003 - HARDWORK - 123 T DE ANSIEDADE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ABrLI15WtBmNwQ7pZxoIpoM/HD%20-%20003%20-%20HARDWORK%20-%20123%20T%20DE%20ANSIEDADE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 397,
+        "endPage": 399,
+        "sourceHeading": "Transtornos de Ansiedade",
+        "titleScore": 0.974
+      },
+      {
+        "id": "trilha-3-aula-25",
+        "topic": "Transtorno de Humor",
+        "videoTitle": "HD - 003 - HARDWORK - 123 TRANSTORNO DE HUMOR.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AGHi-xlgfpQ9FUE9PZGRUhQ/HD%20-%20003%20-%20HARDWORK%20-%20123%20TRANSTORNO%20DE%20HUMOR.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 400,
+        "endPage": 404,
+        "sourceHeading": "Transtornos do Humor",
+        "titleScore": 0.968
+      },
+      {
+        "id": "trilha-3-aula-26",
+        "topic": "Psicofarmacologia",
+        "videoTitle": "HD - 003 - HARDWORK - 124 PSICOFARMACOLOGIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AC9B27qumOrIlcYie3xBG5Y/HD%20-%20003%20-%20HARDWORK%20-%20124%20PSICOFARMACOLOGIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 405,
+        "endPage": 409,
+        "sourceHeading": "Psicofarmacologia",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-27",
+        "topic": "Cirrose Hepática",
+        "videoTitle": "HD - 003 - HARDWORK - 125 CIRROSE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ANwTVW92hpqqNUYF_PjDqAc/HD%20-%20003%20-%20HARDWORK%20-%20125%20CIRROSE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 410,
+        "endPage": 414,
+        "sourceHeading": "Cirrose Hepática",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-28",
+        "topic": "Complicações da Cirrose Hepática",
+        "videoTitle": "HD - 003 - HARDWORK - 126 COMPLICAÇÕES CIRROSE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ALi23-fLJ2xFGdxkGUInY30/HD%20-%20003%20-%20HARDWORK%20-%20126%20COMPLICA%C3%87%C3%95ES%20CIRROSE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 415,
+        "endPage": 419,
+        "sourceHeading": "Complicações da Cirrose",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-29",
+        "topic": "Acidente Vascular Cerebral Isquêmico (A VCI)",
+        "videoTitle": "HD - 003 - HARDWORK - 127 AVCI.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AL3UIVy5KfuEcK35bagQ2Vc/HD%20-%20003%20-%20HARDWORK%20-%20127%20AVCI.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 420,
+        "endPage": 424,
+        "sourceHeading": "Acidente Vascular Cerebral Isquêmico (A VCI)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-30",
+        "topic": "Acidente Vascular Cerebral Hemorrágico (A VCH)",
+        "videoTitle": "HD - 003 - HARDWORK - 128 AVCH.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/APW0WpY3oHt0HaEWO2JWbog/HD%20-%20003%20-%20HARDWORK%20-%20128%20AVCH.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 425,
+        "endPage": 429,
+        "sourceHeading": "Acidente Vascular Cerebral Hemorrágico (A VCH)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-31",
+        "topic": "Suporte Avançado de Vida em Cardiologia (ACLS)",
+        "videoTitle": "HD - 003 - HARDWORK - 129 ACLS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHDJz7pKPlctey9jG6TlONM/HD%20-%20003%20-%20HARDWORK%20-%20129%20ACLS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 430,
+        "endPage": 433,
+        "sourceHeading": "Suporte Avançado de Vida em Cardiologia (ACLS)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-32",
+        "topic": "Hemorragia Digestiva Alta (HDA) Varicosa",
+        "videoTitle": "HD - 003 - HARDWORK - 130 HDA VARICOSA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ANpmbZxMdUg8PLZRzBZyDCU/HD%20-%20003%20-%20HARDWORK%20-%20130%20HDA%20VARICOSA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 434,
+        "endPage": 438,
+        "sourceHeading": "Hemorragia Digestiva Alta (HDA) Varicosa",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-33",
+        "topic": "Tratamento da HDA Varicosa (Recidiva e Prevenção)",
+        "videoTitle": "HD - 003 - HARDWORK - 131 TRATAMENTO DA HDA VARICOSA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/APIrmpK--MfnlRY_P3arQAo/HD%20-%20003%20-%20HARDWORK%20-%20131%20TRATAMENTO%20DA%20HDA%20VARICOSA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 439,
+        "endPage": 441,
+        "sourceHeading": "Tratamento da HDA Varicosa (Recidiva e Prevenção)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-34",
+        "topic": "Câncer de Colo do Útero",
+        "videoTitle": "HD - 003 - HARDWORK - 132 CANCER DE COLO DO ÚTERO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHsyU5AzMPB5JMw_JGMqgqI/HD%20-%20003%20-%20HARDWORK%20-%20132%20CANCER%20DE%20COLO%20DO%20%C3%9ATERO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 442,
+        "endPage": 449,
+        "sourceHeading": "Câncer de Colo do Útero",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-35",
+        "topic": "Atualizações no Rastreamento do Câncer de Colo do Útero",
+        "videoTitle": "HD - 003 - HARDWORK - 133 ATUALIZAÇÕES CANCER COLO UTERINO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ADpdjK1qHInfSE93arXCrtc/HD%20-%20003%20-%20HARDWORK%20-%20133%20ATUALIZA%C3%87%C3%95ES%20CANCER%20COLO%20UTERINO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 450,
+        "endPage": 452,
+        "sourceHeading": "Atualizações no Rastreamento do Câncer de Colo do Útero (Diretrizes de 2025)",
+        "titleScore": 0.848
+      },
+      {
+        "id": "trilha-3-aula-36",
+        "topic": "Distúrbios da Hemostasia Primária",
+        "videoTitle": "HD - 003 - HARDWORK - 134 DIST DA HEMOSTASIA PRIMÁRIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AIANNQdnpHEBQH5UaQTrVz4/HD%20-%20003%20-%20HARDWORK%20-%20134%20DIST%20DA%20HEMOSTASIA%20PRIM%C3%81RIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 453,
+        "endPage": 456,
+        "sourceHeading": "Distúrbios da Hemostasia Primária",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-37",
+        "topic": "Síndrome do Intestino Irritável (SII)",
+        "videoTitle": "HD - 003 - HARDWORK - 135 SII.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ABDovuJaPbJmDyLWUcuyuGk/HD%20-%20003%20-%20HARDWORK%20-%20135%20SII.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 457,
+        "endPage": 459,
+        "sourceHeading": "Síndrome do Intestino Irritável (SII)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-38",
+        "topic": "Derrame Pleural",
+        "videoTitle": "HD - 003 - HARDWORK - 136 DERRAME PLEURAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ACFmHXdTCQWMcxmz-xj8GYU/HD%20-%20003%20-%20HARDWORK%20-%20136%20DERRAME%20PLEURAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 460,
+        "endPage": 465,
+        "sourceHeading": "Derrame Pleural",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-39",
+        "topic": "Derrame Pleural Parapneumônico",
+        "videoTitle": "HD - 003 - HARDWORK - 137 DERRAME PARAPNEUMONICO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AEB0rG0euGky5E6xjWBmj7Q/HD%20-%20003%20-%20HARDWORK%20-%20137%20DERRAME%20PARAPNEUMONICO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 466,
+        "endPage": 468,
+        "sourceHeading": "Derrame Pleural Parapneumônico (DPP)",
+        "titleScore": 0.949
+      },
+      {
+        "id": "trilha-3-aula-40",
+        "topic": "Ética Médica",
+        "videoTitle": "HD - 003 - HARDWORK - 138 ÉTICA MÉDICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ACfQu2sDBMk8azcOl2KVLls/HD%20-%20003%20-%20HARDWORK%20-%20138%20%C3%89TICA%20M%C3%89DICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 469,
+        "endPage": 473,
+        "sourceHeading": "Ética Médica",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-41",
+        "topic": "Doenças Benignas do Esôfago",
+        "videoTitle": "HD - 003 - HARDWORK - 139 DOENÇAS BENIGNAS DO ESÔFAGO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AA4m61J8sPze0RzySBq8WcA/HD%20-%20003%20-%20HARDWORK%20-%20139%20DOEN%C3%87AS%20BENIGNAS%20DO%20ES%C3%94FAGO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 474,
+        "endPage": 478,
+        "sourceHeading": "Doenças Benignas do Esôfago",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-42",
+        "topic": "Nódulo de Tireoide",
+        "videoTitle": "HD - 003 - HARDWORK - 140 NÓDULO DA TIREOIDE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AAXbOV6P7KoMJURt9LzhQNg/HD%20-%20003%20-%20HARDWORK%20-%20140%20N%C3%93DULO%20DA%20TIREOIDE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 479,
+        "endPage": 484,
+        "sourceHeading": "Nódulo de Tireoide",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-43",
+        "topic": "Trauma Cervical e de Face",
+        "videoTitle": "HD - 003 - HARDWORK - 141 TRAUMA CERVICAL E DE FACE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AEySNJMcnXODGQVFwtflm8I/HD%20-%20003%20-%20HARDWORK%20-%20141%20TRAUMA%20CERVICAL%20E%20DE%20FACE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 485,
+        "endPage": 490,
+        "sourceHeading": "Trauma Cervical e de Face",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-44",
+        "topic": "Puerpério",
+        "videoTitle": "HD - 003 - HARDWORK - 142 PUERPÉRIO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHTANMW3ZNbvtwrVuGk-MyM/HD%20-%20003%20-%20HARDWORK%20-%20142%20PUERP%C3%89RIO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 491,
+        "endPage": 496,
+        "sourceHeading": "Puerpério",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-45",
+        "topic": "Prematuridade e Incompetência Cervical",
+        "videoTitle": "HD - 003 - HARDWORK - 143 PREMATURIDADE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AGfMjpDVFTpGCvfe46DJ2Qs/HD%20-%20003%20-%20HARDWORK%20-%20143%20PREMATURIDADE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 497,
+        "endPage": 503,
+        "sourceHeading": "Prematuridade e Incompetência Cervical",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-46",
+        "topic": "Icterícia Neonatal",
+        "videoTitle": "HD - 003 - HARDWORK - 144 ICTERÍCIA NEONATAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AC9ZODP27QI946zZE0_5LMM/HD%20-%20003%20-%20HARDWORK%20-%20144%20ICTER%C3%8DCIA%20NEONATAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 504,
+        "endPage": 508,
+        "sourceHeading": "Icterícia Neonatal",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-3-aula-47",
+        "topic": "Baixa Estatura em Pediatria",
+        "videoTitle": "HD - 003 - HARDWORK - 145 BAIXA ESTATURA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOMoLncwwKOcca_me1GOog0/HD%20-%20003%20-%20HARDWORK%20-%20145%20BAIXA%20ESTATURA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 509,
+        "endPage": 511,
+        "sourceHeading": "Baixa Estatura em Pediatria",
+        "titleScore": 1.0
+      }
+    ],
+    "trilha-4": [
+      {
+        "id": "trilha-4-aula-1",
+        "topic": "Anemias Hemolíticas",
+        "videoTitle": "HD - 004 - HARDWORK - 100 ANEMIAS HEMOLÍTICAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AP--o6BdKAHTmr37VOTqP0s/HD%20-%20004%20-%20HARDWORK%20-%20100%20ANEMIAS%20HEMOL%C3%8DTICAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 514,
+        "endPage": 516,
+        "sourceHeading": "Anemias hemolíticas",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-2",
+        "topic": "Anemia Falciforme",
+        "videoTitle": "HD - 004 - HARDWORK - 101 ANEMIA FALCIFORME.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AC8n2YkCLK3pBZ1yv5yOAaU/HD%20-%20004%20-%20HARDWORK%20-%20101%20ANEMIA%20FALCIFORME.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 517,
+        "endPage": 521,
+        "sourceHeading": "Anemia Falciforme",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-3",
+        "topic": "Doenças Glomerulares",
+        "videoTitle": "HD - 004 - HARDWORK - 102 DOENÇAS GLOMERULARES.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AN-hCPtDk9Vcc1iRtudnZDY/HD%20-%20004%20-%20HARDWORK%20-%20102%20DOEN%C3%87AS%20GLOMERULARES.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 522,
+        "endPage": 525,
+        "sourceHeading": "Doenças Glomerulares",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-4",
+        "topic": "Insuficiência Cardíaca (IC)",
+        "videoTitle": "HD - 004 - HARDWORK - 103 IC .mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOo19asxJKr95f7D9mE7_Xs/HD%20-%20004%20-%20HARDWORK%20-%20103%20IC%20.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 526,
+        "endPage": 529,
+        "sourceHeading": "Insuficiência Cardíaca (IC)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-5",
+        "topic": "Injúria Renal Aguda (IRA)",
+        "videoTitle": "HD - 004 - HARDWORK - 104 INJURIA RENAL AGUDA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/APAvNVsDuP11z8IQxVfnc3E/HD%20-%20004%20-%20HARDWORK%20-%20104%20INJURIA%20RENAL%20AGUDA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 530,
+        "endPage": 532,
+        "sourceHeading": "Injúria Renal Aguda (IRA",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-6",
+        "topic": "IRA Intrínseca",
+        "videoTitle": "HD - 004 - HARDWORK - 105 IRA INTRINSECA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AJZvirzpLMF0RfAeQAzVED0/HD%20-%20004%20-%20HARDWORK%20-%20105%20IRA%20INTRINSECA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 533,
+        "endPage": 536,
+        "sourceHeading": "Injúria Renal Aguda (IRA) Intrínseca",
+        "titleScore": 0.605
+      },
+      {
+        "id": "trilha-4-aula-7",
+        "topic": "Tabagismo",
+        "videoTitle": "HD - 004 - HARDWORK - 106 TABAGISMO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHw0Ve_aqHuqROgTQIbGfBw/HD%20-%20004%20-%20HARDWORK%20-%20106%20TABAGISMO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 537,
+        "endPage": 539,
+        "sourceHeading": "Tabagismo",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-8",
+        "topic": "Câncer de Esôfago",
+        "videoTitle": "HD - 004 - HARDWORK - 107 CA ESOFAGO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AIMQSWk5gOUWBX1p8_4upv4/HD%20-%20004%20-%20HARDWORK%20-%20107%20CA%20ESOFAGO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 540,
+        "endPage": 543,
+        "sourceHeading": "Câncer de Esôfago",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-9",
+        "topic": "Avaliação Pré-Operatória",
+        "videoTitle": "HD - 004 - HARDWORK - 108 AVALIACAO PRE-OP.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHbg3lLcUQWa9iXXs5K5_I4/HD%20-%20004%20-%20HARDWORK%20-%20108%20AVALIACAO%20PRE-OP.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 544,
+        "endPage": 548,
+        "sourceHeading": "Avaliação Pré-Operatória",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-10",
+        "topic": "Protocolo ACERTO",
+        "videoTitle": "HD - 004 - HARDWORK - 109 PROTOCOLO ACERTO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ABbKqFkeObRD_mNCt3DxlN8/HD%20-%20004%20-%20HARDWORK%20-%20109%20PROTOCOLO%20ACERTO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 549,
+        "endPage": 552,
+        "sourceHeading": "Protocolo ACERTO",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-11",
+        "topic": "Endometriose",
+        "videoTitle": "HD - 004 - HARDWORK - 110 ENDOMETRIOSE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AB-ii-HL3-aMXS58f0qFS1c/HD%20-%20004%20-%20HARDWORK%20-%20110%20ENDOMETRIOSE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 553,
+        "endPage": 556,
+        "sourceHeading": "Endometriose",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-12",
+        "topic": "Rotura Prematura de Membranas (RPMO)",
+        "videoTitle": "HD - 004 - HARDWORK - 111 ROTURA PREMATURA DE MEMBRANAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AP4Mwz8W7Ku5oLNynOTbbfI/HD%20-%20004%20-%20HARDWORK%20-%20111%20ROTURA%20PREMATURA%20DE%20MEMBRANAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 557,
+        "endPage": 560,
+        "sourceHeading": "Rotura Prematura de Membranas Ovulares (RPMO)",
+        "titleScore": 0.875
+      },
+      {
+        "id": "trilha-4-aula-13",
+        "topic": "Triagem Neonatal",
+        "videoTitle": "HD - 004 - HARDWORK - 112 TRIAGEM NETONATAL .mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AA0Fg7Tb_qpZga_qzIkulGw/HD%20-%20004%20-%20HARDWORK%20-%20112%20TRIAGEM%20NETONATAL%20.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 561,
+        "endPage": 563,
+        "sourceHeading": "Triagem Neonatal",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-14",
+        "topic": "Pneumonia na Infância",
+        "videoTitle": "HD - 004 - HARDWORK - 113 PNEUMONIA NA INFANCIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ABvN6ijFQYYYcKWQibuR5vk/HD%20-%20004%20-%20HARDWORK%20-%20113%20PNEUMONIA%20NA%20INFANCIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 564,
+        "endPage": 568,
+        "sourceHeading": "Pneumonia na Infância",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-15",
+        "topic": "PTT e SHU (Púrpura Trombocitopênica Trombótica / Síndrome Hemolítico-Urêmica)",
+        "videoTitle": "HD - 004 - HARDWORK - 114 PTT SHU.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ADmVDVvaqeNl8NhEwA5dWoI/HD%20-%20004%20-%20HARDWORK%20-%20114%20PTT%20SHU.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 569,
+        "endPage": 571,
+        "sourceHeading": "Anemias Hemolíticas Microangiopáticas (PTT e SHU)",
+        "titleScore": 0.371
+      },
+      {
+        "id": "trilha-4-aula-16",
+        "topic": "Insuficiência Cardíaca Descompensada",
+        "videoTitle": "HD - 004 - HARDWORK - 115 IC DESCOMPENSADA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ACeYx7GtE9tVIFYz2ZU_fBQ/HD%20-%20004%20-%20HARDWORK%20-%20115%20IC%20DESCOMPENSADA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 572,
+        "endPage": 575,
+        "sourceHeading": "Insuficiência Cardíaca (IC) Descompensada",
+        "titleScore": 0.971
+      },
+      {
+        "id": "trilha-4-aula-17",
+        "topic": "Talassemia",
+        "videoTitle": "HD - 004 - HARDWORK - 116 TALASSEMIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AIvkgn7anvdF7FUVEF0cTJw/HD%20-%20004%20-%20HARDWORK%20-%20116%20TALASSEMIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 576,
+        "endPage": 578,
+        "sourceHeading": "Talassemia",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-18",
+        "topic": "Complicações Pós-Operatórias",
+        "videoTitle": "HD - 004 - HARDWORK - 117 COMPLICAÇÕES PÓS-OP.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ANPtR4RcvgTESuGuPP5VcRk/HD%20-%20004%20-%20HARDWORK%20-%20117%20COMPLICA%C3%87%C3%95ES%20P%C3%93S-OP.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 579,
+        "endPage": 583,
+        "sourceHeading": "Complicações Pós-Operatórias",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-19",
+        "topic": "Queimados",
+        "videoTitle": "HD - 004 - HARDWORK - 118 QUEIMADOS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOaZs1A3RBge3buUIh6j7C0/HD%20-%20004%20-%20HARDWORK%20-%20118%20QUEIMADOS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 584,
+        "endPage": 587,
+        "sourceHeading": "Atendimento ao Paciente Queimado",
+        "titleScore": 0.421
+      },
+      {
+        "id": "trilha-4-aula-20",
+        "topic": "Câncer Gástrico",
+        "videoTitle": "HD - 004 - HARDWORK - 119 CANCER GASTRICO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AB4khI_sli-X741TNzALUGg/HD%20-%20004%20-%20HARDWORK%20-%20119%20CANCER%20GASTRICO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 588,
+        "endPage": 591,
+        "sourceHeading": "Câncer Gástrico",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-21",
+        "topic": "Síndrome dos Ovários Policísticos (SOP)",
+        "videoTitle": "HD - 004 - HARDWORK - 120 SOP.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AGWnfw-698HCj8Mqh9z-OFc/HD%20-%20004%20-%20HARDWORK%20-%20120%20SOP.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 592,
+        "endPage": 595,
+        "sourceHeading": "Síndrome dos Ovários Policísticos (SOP)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-22",
+        "topic": "TORCHS (Infecções Congênitas)",
+        "videoTitle": "HD - 004 - HARDWORK - 121 TORCHS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AFeHbAVeyvg5GsEAUk5dda0/HD%20-%20004%20-%20HARDWORK%20-%20121%20TORCHS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 596,
+        "endPage": 599,
+        "sourceHeading": "Infecções Congênitas (TORCHS)",
+        "titleScore": 0.76
+      },
+      {
+        "id": "trilha-4-aula-23",
+        "topic": "Imunizações",
+        "videoTitle": "HD - 004 - HARDWORK - 122 IMUNIZAÇOES.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ABI4eY4qb9KeMjRHVFwBxNU/HD%20-%20004%20-%20HARDWORK%20-%20122%20IMUNIZA%C3%87OES.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 600,
+        "endPage": 604,
+        "sourceHeading": "Imunizações",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-24",
+        "topic": "Vacina BCG",
+        "videoTitle": "HD - 004 - HARDWORK - 123 BCG.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AMxQ28KOJaT6lPiH33wPwHg/HD%20-%20004%20-%20HARDWORK%20-%20123%20BCG.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 605,
+        "endPage": 606,
+        "sourceHeading": "Vacina BCG",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-25",
+        "topic": "Trauma Pélvico",
+        "videoTitle": "HD - 004 - HARDWORK - 124 TRAUMA PELVICO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/APg7BfRChrbp0mrVuSwwo_Q/HD%20-%20004%20-%20HARDWORK%20-%20124%20TRAUMA%20PELVICO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 607,
+        "endPage": 609,
+        "sourceHeading": "Trauma Pélvico",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-26",
+        "topic": "Diabetes Mellitus (Complicações Crônicas)",
+        "videoTitle": "HD - 004 - HARDWORK - 125 DM COMPLICAÇOES CRONICAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AE08rzpnS535_zxsLa8SNj4/HD%20-%20004%20-%20HARDWORK%20-%20125%20DM%20COMPLICA%C3%87OES%20CRONICAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 610,
+        "endPage": 613,
+        "sourceHeading": "Complicações Crônicas do Diabetes Mellitus",
+        "titleScore": 0.69
+      },
+      {
+        "id": "trilha-4-aula-27",
+        "topic": "Vigilância Epidemiológica",
+        "videoTitle": "HD - 004 - HARDWORK - 126 VIGILANCIA EPIDEMIOLOGICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ANDn--IfSbDU2EuMgfvka_k/HD%20-%20004%20-%20HARDWORK%20-%20126%20VIGILANCIA%20EPIDEMIOLOGICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 614,
+        "endPage": 615,
+        "sourceHeading": "Vigilância Epidemiológica",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-28",
+        "topic": "Doenças Orificiais",
+        "videoTitle": "HD - 004 - HARDWORK - 127 DOENÇAS ORIFICIAIS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/APmGghNMHAcyv4ekSwGPR7Q/HD%20-%20004%20-%20HARDWORK%20-%20127%20DOEN%C3%87AS%20ORIFICIAIS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 616,
+        "endPage": 620,
+        "sourceHeading": "Doenças Orificiais",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-29",
+        "topic": "Estudos Observacionais",
+        "videoTitle": "HD - 004 - HARDWORK - 128 ESTUDOS OBSERVACIONAIS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AB7cO-o-WkE-qE_s_bu-Sqg/HD%20-%20004%20-%20HARDWORK%20-%20128%20ESTUDOS%20OBSERVACIONAIS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 621,
+        "endPage": 624,
+        "sourceHeading": "Estudos Observacionais",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-30",
+        "topic": "Hemorragia Digestiva Baixa (HDB)",
+        "videoTitle": "HD - 004 - HARDWORK - 129 HEMORRAGIA DIGESTIVA BAIXA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHVis4Bf21Htfgh7wKoaOws/HD%20-%20004%20-%20HARDWORK%20-%20129%20HEMORRAGIA%20DIGESTIVA%20BAIXA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 625,
+        "endPage": 628,
+        "sourceHeading": "Hemorragia Digestiva Baixa (HDB)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-31",
+        "topic": "Climatério e Menopausa",
+        "videoTitle": "HD - 004 - HARDWORK - 130 CLIMATERIO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AI8G021mBw-iBgsP4XDLwig/HD%20-%20004%20-%20HARDWORK%20-%20130%20CLIMATERIO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 629,
+        "endPage": 633,
+        "sourceHeading": "Climatério e Menopausa",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-32",
+        "topic": "Puberdade Precoce e Tardia",
+        "videoTitle": "HD - 004 - HARDWORK - 131 PUBERDADE PRECOCE E TARDIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHB7cFd4HBtIJU5ZBpl5cqs/HD%20-%20004%20-%20HARDWORK%20-%20131%20PUBERDADE%20PRECOCE%20E%20TARDIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 634,
+        "endPage": 636,
+        "sourceHeading": "Puberdade Precoce e Tardia",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-33",
+        "topic": "Infecção do Trato Urinário em Pediatria (ITU PED)",
+        "videoTitle": "HD - 004 - HARDWORK - 132 ITU PED.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AMvF021WfhqfEmYHWTr_-5c/HD%20-%20004%20-%20HARDWORK%20-%20132%20ITU%20PED.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 637,
+        "endPage": 639,
+        "sourceHeading": "Infecção do Trato Urinário (ITU) em Pediatria",
+        "titleScore": 0.952
+      },
+      {
+        "id": "trilha-4-aula-34",
+        "topic": "História e Legislação do SUS",
+        "videoTitle": "HD - 004 - HARDWORK - 133 SUS HISTORIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOp3Fdcy5mTtyuGsYNd-VrA/HD%20-%20004%20-%20HARDWORK%20-%20133%20SUS%20HISTORIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 640,
+        "endPage": 642,
+        "sourceHeading": "História e Legislação do SUS",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-35",
+        "topic": "Acidentes por Animais Peçonhentos",
+        "videoTitle": "HD - 004 - HARDWORK - 134 ACIDENTES ANIMAIS PEÇONHENTOS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AH6UJfS8ucMn6qkSpMS352o/HD%20-%20004%20-%20HARDWORK%20-%20134%20ACIDENTES%20ANIMAIS%20PE%C3%87ONHENTOS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 643,
+        "endPage": 646,
+        "sourceHeading": "Acidentes por Animais Peçonhentos",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-36",
+        "topic": "Hanseníase",
+        "videoTitle": "HD - 004 - HARDWORK - 135 HANSENIASE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AKrHRHJZjGxvwUH6IsKvAeM/HD%20-%20004%20-%20HARDWORK%20-%20135%20HANSENIASE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 647,
+        "endPage": 649,
+        "sourceHeading": "Hanseníase",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-37",
+        "topic": "Taquiarritmias",
+        "videoTitle": "HD - 004 - HARDWORK - 136 TAQUIARRITMIAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ADRiktiVneGsKmPp2Gu8FV4/HD%20-%20004%20-%20HARDWORK%20-%20136%20TAQUIARRITMIAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 650,
+        "endPage": 655,
+        "sourceHeading": "Taquiarritmias",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-38",
+        "topic": "Psiquiatria da Infância e da Adolescência",
+        "videoTitle": "HD - 004 - HARDWORK - 137 PSI INFANCIA E ADOLESCENCIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AP_Rv5BWDX3mtVnNW0rV3W0/HD%20-%20004%20-%20HARDWORK%20-%20137%20PSI%20INFANCIA%20E%20ADOLESCENCIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 656,
+        "endPage": 658,
+        "sourceHeading": "Psiquiatria da Infância e da Adolescência",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-39",
+        "topic": "Litíase Urinária",
+        "videoTitle": "HD - 004 - HARDWORK - 138 LITIASE URINÁRIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ALmReZFg4tjXuTzXBl964Es/HD%20-%20004%20-%20HARDWORK%20-%20138%20LITIASE%20URIN%C3%81RIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 659,
+        "endPage": 661,
+        "sourceHeading": "Litíase Urinária (Nefrolitíase)",
+        "titleScore": 0.714
+      },
+      {
+        "id": "trilha-4-aula-40",
+        "topic": "Infecções na Gestação 01 (HIV , Sífilis, Toxoplasmose)",
+        "videoTitle": "HD - 004 - HARDWORK - 139 INFECÇÕES NA GESTAÇÃO 01.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ANYVGKo7XA7nZROuxDAivQw/HD%20-%20004%20-%20HARDWORK%20-%20139%20INFEC%C3%87%C3%95ES%20NA%20GESTA%C3%87%C3%83O%2001.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 662,
+        "endPage": 665,
+        "sourceHeading": "Infecções na Gestação (Parte 01)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-41",
+        "topic": "Infecções na Gestação 02 (Herpes Genital, Hepatites B e C)",
+        "videoTitle": "HD - 004 - HARDWORK - 139 INFECÇÕES NA GESTAÇÃO 02 .mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AGRttaeY3uvYruU_zHZz61Y/HD%20-%20004%20-%20HARDWORK%20-%20139%20INFEC%C3%87%C3%95ES%20NA%20GESTA%C3%87%C3%83O%2002%20.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 666,
+        "endPage": 669,
+        "sourceHeading": "Infecções na Gestação (Parte 02)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-42",
+        "topic": "Sangramento Uterino Anormal (SUA)",
+        "videoTitle": "HD - 004 - HARDWORK - 140 SUA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AKdEmaG-57s5gwIt4O3RQQE/HD%20-%20004%20-%20HARDWORK%20-%20140%20SUA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 670,
+        "endPage": 674,
+        "sourceHeading": "Sangramento Uterino Anormal (SUA)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-43",
+        "topic": "Estudos Intervencionais",
+        "videoTitle": "HD - 004 - HARDWORK - 141 ESTUDOS INTERVENCIONAIS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AO0u9CNSjl2FJnf_djEpYVY/HD%20-%20004%20-%20HARDWORK%20-%20141%20ESTUDOS%20INTERVENCIONAIS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 675,
+        "endPage": 678,
+        "sourceHeading": "Estudos Intervencionais",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-44",
+        "topic": "Bradiarritmias",
+        "videoTitle": "HD - 004 - HARDWORK - 142 BRADIARRITMIAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AFBmaXTG5858Bf138rGH7tU/HD%20-%20004%20-%20HARDWORK%20-%20142%20BRADIARRITMIAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 679,
+        "endPage": 682,
+        "sourceHeading": "Bradiarritmias",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-4-aula-45",
+        "topic": "Indicadores de Saúde",
+        "videoTitle": "HD - 004 - HARDWORK - 143 INDICADORES DE SAÚDE .mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ANShfjRDdJtKQbp8vwWji4k/HD%20-%20004%20-%20HARDWORK%20-%20143%20INDICADORES%20DE%20SA%C3%9ADE%20.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 683,
+        "endPage": 686,
+        "sourceHeading": "Indicadores de Saúde",
+        "titleScore": 1.0
+      }
+    ],
+    "trilha-5": [
+      {
+        "id": "trilha-5-aula-1",
+        "topic": "Distúrbios Ácido-Base",
+        "videoTitle": "HD - 005 - HARDWORK - 100 DIST ACIDO-BASE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AKdXcr2OBqTqaLd8ngrbGIs/HD%20-%20005%20-%20HARDWORK%20-%20100%20DIST%20ACIDO-BASE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 688,
+        "endPage": 691,
+        "sourceHeading": "Distúrbios Ácido-Base",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-2",
+        "topic": "Distúrbios do Potássio",
+        "videoTitle": "HD - 005 - HARDWORK - 101 POTASSIO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ADJRvdvtmvke_f_ETmYFvVU/HD%20-%20005%20-%20HARDWORK%20-%20101%20POTASSIO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 692,
+        "endPage": 694,
+        "sourceHeading": "Distúrbios do Potássio",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-3",
+        "topic": "Câncer de Pele e Melanoma",
+        "videoTitle": "HD - 005 - HARDWORK - 102 CA MELANOMA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AAZmQNI6_pq7NiDPL9VdNt0/HD%20-%20005%20-%20HARDWORK%20-%20102%20CA%20MELANOMA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 695,
+        "endPage": 698,
+        "sourceHeading": "Câncer de Pele – Melanoma",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-4",
+        "topic": "Infecção do Trato Urinário na Gestação",
+        "videoTitle": "HD - 005 - HARDWORK - 103 ITU NA GEST.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AD_3vxItNQBbWUWO70n2oF0/HD%20-%20005%20-%20HARDWORK%20-%20103%20ITU%20NA%20GEST.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 699,
+        "endPage": 701,
+        "sourceHeading": "Infecção do Trato Urinário (ITU) na Gestação",
+        "titleScore": 0.951
+      },
+      {
+        "id": "trilha-5-aula-5",
+        "topic": "Câncer de Endométrio",
+        "videoTitle": "HD - 005 - HARDWORK - 104 CA ENDOMETRIO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AFZli1gNxxHznS-BZIDM3R8/HD%20-%20005%20-%20HARDWORK%20-%20104%20CA%20ENDOMETRIO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 702,
+        "endPage": 705,
+        "sourceHeading": "Câncer de Endométrio",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-6",
+        "topic": "Distúrbios da Hemostasia Secundária",
+        "videoTitle": "HD - 005 - HARDWORK - 105 DIST DA HEMOSTASIA SECUNDÁRIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AGDjxQlm0uB25mjKVfrVc8w/HD%20-%20005%20-%20HARDWORK%20-%20105%20DIST%20DA%20HEMOSTASIA%20SECUND%C3%81RIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 706,
+        "endPage": 708,
+        "sourceHeading": "Distúrbios da Hemostasia Secundária",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-7",
+        "topic": "Anticoagulantes",
+        "videoTitle": "HD - 005 - HARDWORK - 106 ANTICOAGULANTES.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ADJLyxme3iXRn2qt0bLI1l0/HD%20-%20005%20-%20HARDWORK%20-%20106%20ANTICOAGULANTES.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 709,
+        "endPage": 713,
+        "sourceHeading": "Anticoagulantes",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-8",
+        "topic": "HIV / AIDS",
+        "videoTitle": "HD - 005 - HARDWORK - 107 HIV - AIDS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ADkcMkEAuLpwpWxY1GibpkE/HD%20-%20005%20-%20HARDWORK%20-%20107%20HIV%20-%20AIDS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 714,
+        "endPage": 717,
+        "sourceHeading": "HIV / AIDS",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-9",
+        "topic": "Gestão em Saúde",
+        "videoTitle": "HD - 005 - HARDWORK - 108 GESTAO EM SAUDE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AE2BdsTg37zb5FsONCMpOTY/HD%20-%20005%20-%20HARDWORK%20-%20108%20GESTAO%20EM%20SAUDE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 718,
+        "endPage": 720,
+        "sourceHeading": "Gestão em Saúde",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-10",
+        "topic": "Alcoolismo",
+        "videoTitle": "HD - 005 - HARDWORK - 109 ALCOOLISMO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AJpMF4ofZVGS-DgxCfsdcg4/HD%20-%20005%20-%20HARDWORK%20-%20109%20ALCOOLISMO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 721,
+        "endPage": 724,
+        "sourceHeading": "Alcoolismo / Transtornos por Uso de Álcool",
+        "titleScore": 0.465
+      },
+      {
+        "id": "trilha-5-aula-11",
+        "topic": "Geriatria",
+        "videoTitle": "HD - 005 - HARDWORK - 110 GERIATRIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ALhzFmp9ZK_ZoldVWW5B2UI/HD%20-%20005%20-%20HARDWORK%20-%20110%20GERIATRIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 725,
+        "endPage": 727,
+        "sourceHeading": "Geriatria",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-12",
+        "topic": "Rastreamento",
+        "videoTitle": "HD - 005 - HARDWORK - 111 RASTREAMENTO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AKY8wgBywJIF2Zl5q0sd8aM/HD%20-%20005%20-%20HARDWORK%20-%20111%20RASTREAMENTO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 728,
+        "endPage": 731,
+        "sourceHeading": "Rastreamento",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-13",
+        "topic": "Suporte Básico e Avançado de Vida em Pediatria (PBLS / PALS)",
+        "videoTitle": "HD - 005 - HARDWORK - 112 PBLS PALS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ANY9uLN4bqkBwrI0ACEHydI/HD%20-%20005%20-%20HARDWORK%20-%20112%20PBLS%20PALS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 732,
+        "endPage": 735,
+        "sourceHeading": "Suporte Básico e Avançado de Vida em Pediatria (PBLS / PALS)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-14",
+        "topic": "Testes Diagnósticos",
+        "videoTitle": "HD - 005 - HARDWORK - 113 TESTES DIAGNOSTICOS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AKAsX0JeCojGJpTMoDFCHUs/HD%20-%20005%20-%20HARDWORK%20-%20113%20TESTES%20DIAGNOSTICOS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 736,
+        "endPage": 738,
+        "sourceHeading": "Testes Diagnósticos",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-15",
+        "topic": "Estratégia Saúde da Família (ESF)",
+        "videoTitle": "HD - 005 - HARDWORK - 114 ESF.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ANH2AvqbqXVMgInXyFj2nwk/HD%20-%20005%20-%20HARDWORK%20-%20114%20ESF.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 739,
+        "endPage": 741,
+        "sourceHeading": "Estratégia Saúde da Família (ESF)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-16",
+        "topic": "Osteoartrite",
+        "videoTitle": "HD - 005 - HARDWORK - 115 OSTEOARTRITE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ALha4ep6a_jCFEYlu6LUNQA/HD%20-%20005%20-%20HARDWORK%20-%20115%20OSTEOARTRITE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 742,
+        "endPage": 745,
+        "sourceHeading": "Osteoartrite",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-17",
+        "topic": "Lombalgia",
+        "videoTitle": "HD - 005 - HARDWORK - 116 LOMBALGIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ALVnJlImfK7T1cILKyBzX28/HD%20-%20005%20-%20HARDWORK%20-%20116%20LOMBALGIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 746,
+        "endPage": 748,
+        "sourceHeading": "Lombalgia",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-18",
+        "topic": "Espondiloartrites Soronegativas",
+        "videoTitle": "HD - 005 - HARDWORK - 117 ESPONDILOARTRITES SORONEGATIVAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AB80v6HdsYUcfEyHbOAL_sk/HD%20-%20005%20-%20HARDWORK%20-%20117%20ESPONDILOARTRITES%20SORONEGATIVAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 749,
+        "endPage": 751,
+        "sourceHeading": "Espondilartrites soronegativas",
+        "titleScore": 0.983
+      },
+      {
+        "id": "trilha-5-aula-19",
+        "topic": "Febre Reumática",
+        "videoTitle": "HD - 005 - HARDWORK - 118 FEBRE REUMATICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AAXwCYg2UgjCbAVcehzA-1o/HD%20-%20005%20-%20HARDWORK%20-%20118%20FEBRE%20REUMATICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 752,
+        "endPage": 755,
+        "sourceHeading": "Febre Reumática",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-20",
+        "topic": "Dermatites e Urticária",
+        "videoTitle": "HD - 005 - HARDWORK - 119 DERMATITES.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AKCHSn-MU6NnImObNeDDX7Q/HD%20-%20005%20-%20HARDWORK%20-%20119%20DERMATITES.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 756,
+        "endPage": 757,
+        "sourceHeading": "Dermatites e Urticária",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-21",
+        "topic": "Valvopatias",
+        "videoTitle": "HD - 005 - HARDWORK - 120 VALVOPATIAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ALXLduL35JySKvsRbAQzSBY/HD%20-%20005%20-%20HARDWORK%20-%20120%20VALVOPATIAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 758,
+        "endPage": 761,
+        "sourceHeading": "Valvopatias",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-22",
+        "topic": "Doença Vascular Periférica",
+        "videoTitle": "HD - 005 - HARDWORK - 121 DOENÇA VASCULAR PERIFÉRICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AGnEadjPsBSPGJiWx53d7gI/HD%20-%20005%20-%20HARDWORK%20-%20121%20DOEN%C3%87A%20VASCULAR%20PERIF%C3%89RICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 762,
+        "endPage": 765,
+        "sourceHeading": "Doença Vascular Periférica",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-23",
+        "topic": "Epilepsia e Convulsão Febril",
+        "videoTitle": "HD - 005 - HARDWORK - 122 EPILEPSIA E CONVULSÃO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AASoZ_uYogojT51aUb5vMLc/HD%20-%20005%20-%20HARDWORK%20-%20122%20EPILEPSIA%20E%20CONVULS%C3%83O.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 766,
+        "endPage": 768,
+        "sourceHeading": "Epilepsia e Convulsão Febril",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-24",
+        "topic": "Intoxicações Exógenas",
+        "videoTitle": "HD - 005 - HARDWORK - 123 INTOX EXÓGENAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AGPS2fWJkmxXJ9wVJ0oss88/HD%20-%20005%20-%20HARDWORK%20-%20123%20INTOX%20EX%C3%93GENAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 769,
+        "endPage": 773,
+        "sourceHeading": "Intoxicações Exógenas",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-25",
+        "topic": "Hepatites Virais",
+        "videoTitle": "HD - 005 - HARDWORK - 124 HEPATITES VIRAIS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AIuMtYxO1bUuj8KB-kZ3NLo/HD%20-%20005%20-%20HARDWORK%20-%20124%20HEPATITES%20VIRAIS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 774,
+        "endPage": 777,
+        "sourceHeading": "Hepatites Virais",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-26",
+        "topic": "Nódulos Hepáticos Benignos",
+        "videoTitle": "HD - 005 - HARDWORK - 125 NODULOS HEPATICOS BENIGNOS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AMFr6T4__pb3H32mL-mrHn8/HD%20-%20005%20-%20HARDWORK%20-%20125%20NODULOS%20HEPATICOS%20BENIGNOS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 778,
+        "endPage": 780,
+        "sourceHeading": "Nódulos Hepáticos Benignos",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-27",
+        "topic": "Nódulos Hepáticos Malignos",
+        "videoTitle": "HD - 005 - HARDWORK - 126 NODULOS HEPATICOS MALIGNOS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ALWdYAqgaqn-0zGM6oixHwU/HD%20-%20005%20-%20HARDWORK%20-%20126%20NODULOS%20HEPATICOS%20MALIGNOS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 781,
+        "endPage": 783,
+        "sourceHeading": "Nódulos Hepáticos Malignos",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-28",
+        "topic": "Doenças da Próstata",
+        "videoTitle": "HD - 005 - HARDWORK - 127 DOENÇAS DA PROSTATA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AC-6uoHGt4bIJXm6_pzi_-s/HD%20-%20005%20-%20HARDWORK%20-%20127%20DOEN%C3%87AS%20DA%20PROSTATA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 784,
+        "endPage": 788,
+        "sourceHeading": "Doenças da Próstata",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-5-aula-29",
+        "topic": "Urgências Urológicas",
+        "videoTitle": "HD - 005 - HARDWORK - 128 URGENCIAS UROLOGICAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHHH_dpJieketAIwjQVcvI4/HD%20-%20005%20-%20HARDWORK%20-%20128%20URGENCIAS%20UROLOGICAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 789,
+        "endPage": 791,
+        "sourceHeading": "Urgências Urológicas",
+        "titleScore": 1.0
+      }
+    ],
+    "trilha-6": [
+      {
+        "id": "trilha-6-aula-1",
+        "topic": "Técnica Cirúrgica",
+        "videoTitle": "HD - 006 - HARDWORK - 100 TEC CIRURGICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AE5ZPW4r_1BWn2mP7AZduM4/HD%20-%20006%20-%20HARDWORK%20-%20100%20TEC%20CIRURGICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 793,
+        "endPage": 796,
+        "sourceHeading": "Técnica Cirúrgica",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-2",
+        "topic": "SUS: Princípios e Políticas",
+        "videoTitle": "HD - 006 - HARDWORK - 101 SUS PRINCÍPIOS E POLITICAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AA4JEruNn-OD_NA8GgymTuA/HD%20-%20006%20-%20HARDWORK%20-%20101%20SUS%20PRINC%C3%8DPIOS%20E%20POLITICAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 797,
+        "endPage": 799,
+        "sourceHeading": "Princípios e Políticas Públicas do SUS",
+        "titleScore": 0.731
+      },
+      {
+        "id": "trilha-6-aula-3",
+        "topic": "Distúrbios do Cálcio",
+        "videoTitle": "HD - 006 - HARDWORK - 102 CALCIO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AI2kAtjBJhtdxJcYWc5dXcc/HD%20-%20006%20-%20HARDWORK%20-%20102%20CALCIO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 800,
+        "endPage": 803,
+        "sourceHeading": "Distúrbios do Cálcio",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-4",
+        "topic": "Distúrbios do Sódio (Hiponatremia)",
+        "videoTitle": "HD - 006 - HARDWORK - 103 SÓDIO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ALyZ39P0QvO2BxKpSroFCbI/HD%20-%20006%20-%20HARDWORK%20-%20103%20S%C3%93DIO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 804,
+        "endPage": 808,
+        "sourceHeading": "Distúrbios do Sódio",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-5",
+        "topic": "Hipernatremia",
+        "videoTitle": "HD - 006 - HARDWORK - 104 HIPERNATREMIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOOKVZdn1L8baHNveMHkdh4/HD%20-%20006%20-%20HARDWORK%20-%20104%20HIPERNATREMIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 809,
+        "endPage": 811,
+        "sourceHeading": "Hipernatremia",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-6",
+        "topic": "Doença de Parkinson",
+        "videoTitle": "HD - 006 - HARDWORK - 105 PARKINSON.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AIEoHwcKYefXROLV_ZDDSFE/HD%20-%20006%20-%20HARDWORK%20-%20105%20PARKINSON.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 812,
+        "endPage": 815,
+        "sourceHeading": "Doença de Parkinson",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-7",
+        "topic": "Tumores de Cabeça e Pescoço",
+        "videoTitle": "HD - 006 - HARDWORK - 106 TUMORES DE CABEÇA E PESCOÇO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHbQ2nEJvUGOdI0HHBdt9CQ/HD%20-%20006%20-%20HARDWORK%20-%20106%20TUMORES%20DE%20CABE%C3%87A%20E%20PESCO%C3%87O.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 816,
+        "endPage": 820,
+        "sourceHeading": "Tumores de Cabeça, Pescoço e Mediastino",
+        "titleScore": 0.8
+      },
+      {
+        "id": "trilha-6-aula-8",
+        "topic": "Fibromialgia",
+        "videoTitle": "HD - 006 - HARDWORK - 107 FIBROMIALGIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ANGDKsZh0sJivKnaocmjwvc/HD%20-%20006%20-%20HARDWORK%20-%20107%20FIBROMIALGIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 821,
+        "endPage": 823,
+        "sourceHeading": "Fibromialgia",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-9",
+        "topic": "Leucemias",
+        "videoTitle": "HD - 006 - HARDWORK - 108 LEUCEMIAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ABKcnDgzDGrZQr5ihyHYtpo/HD%20-%20006%20-%20HARDWORK%20-%20108%20LEUCEMIAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 824,
+        "endPage": 827,
+        "sourceHeading": "Leucemias",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-10",
+        "topic": "Linfomas",
+        "videoTitle": "HD - 006 - HARDWORK - 109 LINFOMAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ABXEZj0maxE1YvDH2NgdNpY/HD%20-%20006%20-%20HARDWORK%20-%20109%20LINFOMAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 828,
+        "endPage": 831,
+        "sourceHeading": "Linfomas",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-11",
+        "topic": "Cuidados Paliativos",
+        "videoTitle": "HD - 006 - HARDWORK - 110 CUIDADOS PALIATIVOS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOgzTOMee4E6r31Qur6aLy0/HD%20-%20006%20-%20HARDWORK%20-%20110%20CUIDADOS%20PALIATIVOS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 832,
+        "endPage": 835,
+        "sourceHeading": "Cuidados Paliativos",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-12",
+        "topic": "Profilaxia de Tétano",
+        "videoTitle": "HD - 006 - HARDWORK - 111 PROFILAXIA DE TÉTANO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AEnCY8SKN25cOy_sg-GN7DQ/HD%20-%20006%20-%20HARDWORK%20-%20111%20PROFILAXIA%20DE%20T%C3%89TANO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 836,
+        "endPage": 837,
+        "sourceHeading": "Profilaxia do Tétano",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-13",
+        "topic": "Restrição de Crescimento Fetal (RCF)",
+        "videoTitle": "HD - 006 - HARDWORK - 112 RESTRIÇÃO DE CRESCIMENTO FETAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AM4bZn7aB54SA9vHo8F1IN8/HD%20-%20006%20-%20HARDWORK%20-%20112%20RESTRI%C3%87%C3%83O%20DE%20CRESCIMENTO%20FETAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 838,
+        "endPage": 842,
+        "sourceHeading": "Restrição de Crescimento Fetal (RCF)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-14",
+        "topic": "Síndrome da Lise Tumoral (SLT)",
+        "videoTitle": "HD - 006 - HARDWORK - 113 SINDROME DA LISE TUMORAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AI6DoY6gByJzO2ghxNQ1ido/HD%20-%20006%20-%20HARDWORK%20-%20113%20SINDROME%20DA%20LISE%20TUMORAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 843,
+        "endPage": 845,
+        "sourceHeading": "Síndrome da Lise Tumoral (SLT)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-15",
+        "topic": "Anestesia 01 (Anestesia Geral, Farmacologia e Monitorização)",
+        "videoTitle": "HD - 006 - HARDWORK - 114 ANESTESIA GERAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AEE63CaZ0wd20-WNxCBywhk/HD%20-%20006%20-%20HARDWORK%20-%20114%20ANESTESIA%20GERAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 846,
+        "endPage": 849,
+        "sourceHeading": "Anestesia Geral",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-16",
+        "topic": "Anestesia 02 (Locais, Bloqueios e Vias Aéreas)",
+        "videoTitle": "HD - 006 - HARDWORK - 115 ANESTESIA LOCAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHBhboEf7MWGqCa_FOO4HQ0/HD%20-%20006%20-%20HARDWORK%20-%20115%20ANESTESIA%20LOCAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 850,
+        "endPage": 853,
+        "sourceHeading": "Anestesia Local",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-17",
+        "topic": "Doenças do Ovário",
+        "videoTitle": "HD - 006 - HARDWORK - 116 DOENÇAS DO OVÁRIO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AN_gbb-eMSKUmldL2-ntYAI/HD%20-%20006%20-%20HARDWORK%20-%20116%20DOEN%C3%87AS%20DO%20OV%C3%81RIO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 854,
+        "endPage": 858,
+        "sourceHeading": "Doenças do Ovário",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-18",
+        "topic": "Infertilidade Conjugal",
+        "videoTitle": "HD - 006 - HARDWORK - 117 INFERTILIDADE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ADDe1iVPdI3xyl7dRmWrdmI/HD%20-%20006%20-%20HARDWORK%20-%20117%20INFERTILIDADE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 859,
+        "endPage": 863,
+        "sourceHeading": "Infertilidade Conjugal",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-19",
+        "topic": "Doenças Mamárias",
+        "videoTitle": "HD - 006 - HARDWORK - 118 DOENÇAS MAMÁRIAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ANqafZX8x8c8mS1CozxHkxs/HD%20-%20006%20-%20HARDWORK%20-%20118%20DOEN%C3%87AS%20MAM%C3%81RIAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 864,
+        "endPage": 869,
+        "sourceHeading": "Doenças Mamárias",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-20",
+        "topic": "Doenças Congênitas",
+        "videoTitle": "HD - 006 - HARDWORK - 119 DOENÇAS CONGÊNITAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AMUATrEXkrr7WMgEzUgFFtc/HD%20-%20006%20-%20HARDWORK%20-%20119%20DOEN%C3%87AS%20CONG%C3%8ANITAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 870,
+        "endPage": 872,
+        "sourceHeading": "Doenças Congênitas",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-21",
+        "topic": "Desconforto Respiratório Neonatal",
+        "videoTitle": "HD - 006 - HARDWORK - 120 DESCONFORTO RESPIRATÓRIO NEONATAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ACPrFwRyXDolJlyvQh7FGlw/HD%20-%20006%20-%20HARDWORK%20-%20120%20DESCONFORTO%20RESPIRAT%C3%93RIO%20NEONATAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 873,
+        "endPage": 875,
+        "sourceHeading": "Desconforto Respiratório Neonatal",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-22",
+        "topic": "Afecções do Tubo Digestivo na Infância",
+        "videoTitle": "HD - 006 - HARDWORK - 121 AFECÇÕES DO TUBO DIGESTIVO NA INFÂNCIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOTrhSp2IhDMUYnpVN6Xa8o/HD%20-%20006%20-%20HARDWORK%20-%20121%20AFEC%C3%87%C3%95ES%20DO%20TUBO%20DIGESTIVO%20NA%20INF%C3%82NCIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 876,
+        "endPage": 878,
+        "sourceHeading": "Afecções do Tubo Digestivo na Infância (Cirurgia Pediátrica)",
+        "titleScore": 0.763
+      },
+      {
+        "id": "trilha-6-aula-23",
+        "topic": "Defeitos na Parede Abdominal na Infância",
+        "videoTitle": "HD - 006 - HARDWORK - 122 DEFEITOS NA PAREDE ABDOMINAL NA INFÂNCIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AA4vBI5xeMH2y22RpjWWVMI/HD%20-%20006%20-%20HARDWORK%20-%20122%20DEFEITOS%20NA%20PAREDE%20ABDOMINAL%20NA%20INF%C3%82NCIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 879,
+        "endPage": 882,
+        "sourceHeading": "Defeitos na Parede Abdominal na Infância",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-24",
+        "topic": "Febre sem Sinais Localizatórios (FSSL)",
+        "videoTitle": "HD - 006 - HARDWORK - 123 FEBRE SEM SINAIS LOCALIZATÓRIOS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ANs2EoGTrp6d-FPb2yS_CdA/HD%20-%20006%20-%20HARDWORK%20-%20123%20FEBRE%20SEM%20SINAIS%20LOCALIZAT%C3%93RIOS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 883,
+        "endPage": 885,
+        "sourceHeading": "Febre sem Sinais Localizatórios (FSSL)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-25",
+        "topic": "Coqueluche",
+        "videoTitle": "HD - 006 - HARDWORK - 124 COQUELUCHE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/APVml9LyX8n8CFtdAMpOT7A/HD%20-%20006%20-%20HARDWORK%20-%20124%20COQUELUCHE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 886,
+        "endPage": 888,
+        "sourceHeading": "Coqueluche",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-26",
+        "topic": "Profilaxia da Raiva",
+        "videoTitle": "HD - 006 - HARDWORK - 125 PROFILAXIA DA RAIVA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AKzjMNX_RJGRm2TyrVoMIWw/HD%20-%20006%20-%20HARDWORK%20-%20125%20PROFILAXIA%20DA%20RAIVA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 889,
+        "endPage": 890,
+        "sourceHeading": "Profilaxia da Raiva",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-27",
+        "topic": "Cicatrização e Coberturas Cutâneas",
+        "videoTitle": "HD - 006 - HARDWORK - 126 CICATRIZAÇÃO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AG-Tt5M0wkXNqm_VTZ8fe0w/HD%20-%20006%20-%20HARDWORK%20-%20126%20CICATRIZA%C3%87%C3%83O.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 891,
+        "endPage": 894,
+        "sourceHeading": "Cicatrização",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-28",
+        "topic": "Resposta Endócrino-Metabólica ao Trauma (REMIT)",
+        "videoTitle": "HD - 006 - HARDWORK - 127 REMIT.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AB2LrFlhFkLdGV5f9pPlZ8Q/HD%20-%20006%20-%20HARDWORK%20-%20127%20REMIT.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 895,
+        "endPage": 898,
+        "sourceHeading": "Resposta Endócrino-Metabólica ao Trauma (REMIT)",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-29",
+        "topic": "Morte Encefálica e Transplante de Órgãos",
+        "videoTitle": "HD - 006 - HARDWORK - 128 MORTE ENCEFÁLICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AB7-zW-Bsi1_Re_mBWtJRnM/HD%20-%20006%20-%20HARDWORK%20-%20128%20MORTE%20ENCEF%C3%81LICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 899,
+        "endPage": 901,
+        "sourceHeading": "Morte Encefálica",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-6-aula-30",
+        "topic": "Epidemias e Diagrama de Controle",
+        "videoTitle": "HD - 006 - HARDWORK - 129 EPIDEMIAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AJb8w9mA8-jJmWJvYFY5VSw/HD%20-%20006%20-%20HARDWORK%20-%20129%20EPIDEMIAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 902,
+        "endPage": 904,
+        "sourceHeading": "Epidemias",
+        "titleScore": 1.0
+      }
+    ],
+    "trilha-7": [
+      {
+        "id": "trilha-7-aula-1",
+        "topic": "Lúpus",
+        "videoTitle": "HD - 007 - HARDWORK - 100 LUPUS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AJHmLXwAFCUh-YOSrsMygUw/HD%20-%20007%20-%20HARDWORK%20-%20100%20LUPUS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 906,
+        "endPage": 909,
+        "sourceHeading": "Lúpus Eritematoso Sistêmico (LES)",
+        "titleScore": 0.303
+      },
+      {
+        "id": "trilha-7-aula-2",
+        "topic": "POCUS Cardio",
+        "videoTitle": "HD - 007 - HARDWORK - 101 POCUS CARDIO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AN43a5k35yWEPPiUS_DxJAs/HD%20-%20007%20-%20HARDWORK%20-%20101%20POCUS%20CARDIO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 910,
+        "endPage": 912,
+        "sourceHeading": "POCUS Cardio",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-3",
+        "topic": "POCUS Pulmão",
+        "videoTitle": "HD - 007 - HARDWORK - 102 POCUS PULMÃO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AA5xSzn48TY3ol8L3K7I9O0/HD%20-%20007%20-%20HARDWORK%20-%20102%20POCUS%20PULM%C3%83O.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 913,
+        "endPage": 915,
+        "sourceHeading": "POCUS Pulmão",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-4",
+        "topic": "Câncer de Vulva",
+        "videoTitle": "HD - 007 - HARDWORK - 103 CA DE VULVA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AEwOO7xJIzCsWnwJJXQ3EJc/HD%20-%20007%20-%20HARDWORK%20-%20103%20CA%20DE%20VULVA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 916,
+        "endPage": 918,
+        "sourceHeading": "Patologia Vulvar e Câncer de Vulva",
+        "titleScore": 0.595
+      },
+      {
+        "id": "trilha-7-aula-5",
+        "topic": "Infecções Cutâneas",
+        "videoTitle": "HD - 007 - HARDWORK - 104 INFECÇÕES CUTÂNEAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AIaZqLCaYzc2xyAkJ_kXbKw/HD%20-%20007%20-%20HARDWORK%20-%20104%20INFEC%C3%87%C3%95ES%20CUT%C3%82NEAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 919,
+        "endPage": 922,
+        "sourceHeading": "Infecções Cutâneas",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-6",
+        "topic": "Endocardite",
+        "videoTitle": "HD - 007 - HARDWORK - 105 ENDOCARDITE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOuDnlHA9_QAb3bxreKCT5o/HD%20-%20007%20-%20HARDWORK%20-%20105%20ENDOCARDITE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 923,
+        "endPage": 926,
+        "sourceHeading": "Endocardite Infecciosa",
+        "titleScore": 0.688
+      },
+      {
+        "id": "trilha-7-aula-7",
+        "topic": "Vasculites",
+        "videoTitle": "HD - 007 - HARDWORK - 106 VACULITES.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AAz6LnmX9Ebej9NMVsMw-nc/HD%20-%20007%20-%20HARDWORK%20-%20106%20VACULITES.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 927,
+        "endPage": 930,
+        "sourceHeading": "Vasculites",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-8",
+        "topic": "Doença Arterial Coronariana (DAC)",
+        "videoTitle": "HD - 007 - HARDWORK - 107 DAC.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AI6pU__AfsBCBHqInMykZ04/HD%20-%20007%20-%20HARDWORK%20-%20107%20DAC.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 931,
+        "endPage": 934,
+        "sourceHeading": "Doença Arterial Coronariana Crônica (DAC)",
+        "titleScore": 0.863
+      },
+      {
+        "id": "trilha-7-aula-9",
+        "topic": "Aneurisma e Dissecção de Aorta",
+        "videoTitle": "HD - 007 - HARDWORK - 108 ANEURISMA E DISSECÇÃO DE AORTA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AJ6-o5mGXNkNxjck23rtfCI/HD%20-%20007%20-%20HARDWORK%20-%20108%20ANEURISMA%20E%20DISSEC%C3%87%C3%83O%20DE%20AORTA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 935,
+        "endPage": 938,
+        "sourceHeading": "Aneurisma e Dissecção de Aorta",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-10",
+        "topic": "Síndrome de Guillain-Barré",
+        "videoTitle": "HD - 007 - HARDWORK - 109 SINDROME DE GUILLIAN BARRÉ.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHjFUADByKpJaWX_EEmjHks/HD%20-%20007%20-%20HARDWORK%20-%20109%20SINDROME%20DE%20GUILLIAN%20BARR%C3%89.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 939,
+        "endPage": 941,
+        "sourceHeading": "Guillian-Barré",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-11",
+        "topic": "Doenças Inflamatórias Cutâneas",
+        "videoTitle": "HD - 007 - HARDWORK - 110 DOENÇAS INFLAMATÓRIAS CUTÂNEAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOBUNBEMph45m6UXr3E8fvY/HD%20-%20007%20-%20HARDWORK%20-%20110%20DOEN%C3%87AS%20INFLAMAT%C3%93RIAS%20CUT%C3%82NEAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 942,
+        "endPage": 944,
+        "sourceHeading": "Doenças Inflamatórias Cutâneas",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-12",
+        "topic": "Cardiopatias Congênitas",
+        "videoTitle": "HD - 007 - HARDWORK - 111 CARDIOPATIAS CONGÊNITAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AMmVOwhpFnx4dMxkdSZLA38/HD%20-%20007%20-%20HARDWORK%20-%20111%20CARDIOPATIAS%20CONG%C3%8ANITAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 945,
+        "endPage": 947,
+        "sourceHeading": "Cardiopatias Congênitas",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-13",
+        "topic": "Farmacodermias",
+        "videoTitle": "HD - 007 - HARDWORK - 112 FARMACODERMIAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/APGroDRheLN3bEQlMKFVjEU/HD%20-%20007%20-%20HARDWORK%20-%20112%20FARMACODERMIAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 948,
+        "endPage": 949,
+        "sourceHeading": "Farmacodermias",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-14",
+        "topic": "Nódulos do Pulmão",
+        "videoTitle": "HD - 007 - HARDWORK - 113 NÓDULOS DO PULMÃO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AIYni24HJmxpwqyJedO_O1U/HD%20-%20007%20-%20HARDWORK%20-%20113%20N%C3%93DULOS%20DO%20PULM%C3%83O.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 950,
+        "endPage": 953,
+        "sourceHeading": "Nódulos Pulmonares e Câncer de Pulmão",
+        "titleScore": 0.619
+      },
+      {
+        "id": "trilha-7-aula-15",
+        "topic": "Tumores de Pâncreas",
+        "videoTitle": "HD - 007 - HARDWORK - 114 TUMORES DE PÂNCREAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ACXvawNdBWZQq9xHnkFuW4Q/HD%20-%20007%20-%20HARDWORK%20-%20114%20TUMORES%20DE%20P%C3%82NCREAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 954,
+        "endPage": 958,
+        "sourceHeading": "Tumores de Pâncreas",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-16",
+        "topic": "Cirurgia de Obesidade",
+        "videoTitle": "HD - 007 - HARDWORK - 115 CIRURGIA DE OBESIDADE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOmiCbiGY5VrVOggSd4GxbA/HD%20-%20007%20-%20HARDWORK%20-%20115%20CIRURGIA%20DE%20OBESIDADE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 959,
+        "endPage": 962,
+        "sourceHeading": "Cirurgia de Obesidade (Cirurgia Bariátrica e Metabólica)",
+        "titleScore": 0.548
+      },
+      {
+        "id": "trilha-7-aula-17",
+        "topic": "Esquizofrenia",
+        "videoTitle": "HD - 007 - HARDWORK - 116 ESQUIZOFRENIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ACwSoFfM5Vp3eWi6xJFmo_Y/HD%20-%20007%20-%20HARDWORK%20-%20116%20ESQUIZOFRENIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 963,
+        "endPage": 965,
+        "sourceHeading": "Esquizofrenia",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-18",
+        "topic": "Doenças da Adrenal",
+        "videoTitle": "HD - 007 - HARDWORK - 117 DOENÇAS DA ADRENAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOI7gvq99RITh8ikIoNlkGo/HD%20-%20007%20-%20HARDWORK%20-%20117%20DOEN%C3%87AS%20DA%20ADRENAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 966,
+        "endPage": 970,
+        "sourceHeading": "Doenças da Adrenal",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-19",
+        "topic": "Mieloma Múltiplo",
+        "videoTitle": "HD - 007 - HARDWORK - 118 MIELOMA MÚLTIPLO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AGpvRhKQO5zUMWWmNmE8OeU/HD%20-%20007%20-%20HARDWORK%20-%20118%20MIELOMA%20M%C3%9ALTIPLO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 971,
+        "endPage": 975,
+        "sourceHeading": "Mieloma Múltiplo",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-20",
+        "topic": "Gestação Gemelar",
+        "videoTitle": "HD - 007 - HARDWORK - 119 GESTAÇÃO GEMELAR.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ACQZssAHL7-XKB8zhcLfP9E/HD%20-%20007%20-%20HARDWORK%20-%20119%20GESTA%C3%87%C3%83O%20GEMELAR.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 976,
+        "endPage": 979,
+        "sourceHeading": "Gestação Gemelar",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-21",
+        "topic": "Vitalidade Fetal",
+        "videoTitle": "HD - 007 - HARDWORK - 120 VITALIDADE FETAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/APAJqDtejrVFu0YC81dRcP4/HD%20-%20007%20-%20HARDWORK%20-%20120%20VITALIDADE%20FETAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 980,
+        "endPage": 984,
+        "sourceHeading": "Vitalidade Fetal",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-22",
+        "topic": "Doença Renal Crônica",
+        "videoTitle": "HD - 007 - HARDWORK - 121 DOENÇA RENAL CRÔNICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AE0EkAVrzm42uB_3IocLYBg/HD%20-%20007%20-%20HARDWORK%20-%20121%20DOEN%C3%87A%20RENAL%20CR%C3%94NICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 985,
+        "endPage": 988,
+        "sourceHeading": "Doença Renal Crônica (DRC)",
+        "titleScore": 0.889
+      },
+      {
+        "id": "trilha-7-aula-23",
+        "topic": "Câncer do Canal Anal",
+        "videoTitle": "HD - 007 - HARDWORK - 122 CA DO CANAL ANAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ALiZYFRWmzLOIv8K6Z7NBqo/HD%20-%20007%20-%20HARDWORK%20-%20122%20CA%20DO%20CANAL%20ANAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 989,
+        "endPage": 991,
+        "sourceHeading": "Câncer do Canal Anal",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-24",
+        "topic": "Divertículo de Meckel",
+        "videoTitle": "HD - 007 - HARDWORK - 123 DIVERTÍCULO DE MECKEL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOaI7_sOBFG4wChxyPs26ZQ/HD%20-%20007%20-%20HARDWORK%20-%20123%20DIVERT%C3%8DCULO%20DE%20MECKEL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 992,
+        "endPage": 994,
+        "sourceHeading": "Divertículo de Meckel",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-25",
+        "topic": "Síndrome de Fournier",
+        "videoTitle": "HD - 007 - HARDWORK - 124 SÍNDROME DE FOURMIER.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOwakYJToWpvDbaN6YLK1Z0/HD%20-%20007%20-%20HARDWORK%20-%20124%20S%C3%8DNDROME%20DE%20FOURMIER.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 995,
+        "endPage": 997,
+        "sourceHeading": "Síndrome de Fournier e Cisto Pilonidal",
+        "titleScore": 0.593
+      },
+      {
+        "id": "trilha-7-aula-26",
+        "topic": "Hipoglicemia Neonatal",
+        "videoTitle": "HD - 007 - HARDWORK - 125 HIPOGLICEMIA NEONATAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AIaKCTdc24pQJFnCu6cJd7E/HD%20-%20007%20-%20HARDWORK%20-%20125%20HIPOGLICEMIA%20NEONATAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 998,
+        "endPage": 1000,
+        "sourceHeading": "Hipoglicemia Neonatal",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-27",
+        "topic": "Pancreatite Crônica",
+        "videoTitle": "HD - 007 - HARDWORK - 126 PANCREATITE CRÔNICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AF_8zYy45An_MzsjSdDUx4A/HD%20-%20007%20-%20HARDWORK%20-%20126%20PANCREATITE%20CR%C3%94NICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1001,
+        "endPage": 1003,
+        "sourceHeading": "Pancreatite Crônica",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-28",
+        "topic": "Síndrome Antifosfolípide",
+        "videoTitle": "HD - 007 - HARDWORK - 127 SÍNDROME ANTIFOSFOLÍPIDE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AMUek_Pk53IpKLiGR-JYXw0/HD%20-%20007%20-%20HARDWORK%20-%20127%20S%C3%8DNDROME%20ANTIFOSFOL%C3%8DPIDE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1004,
+        "endPage": 1007,
+        "sourceHeading": "Síndrome Antifosfolípide (SAF)",
+        "titleScore": 0.909
+      },
+      {
+        "id": "trilha-7-aula-29",
+        "topic": "Trauma de Extremidade",
+        "videoTitle": "HD - 007 - HARDWORK - 128 TRAUMA DE EXTREMIDADE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ACUU_RZyJYBV-8hP3u2rdi4/HD%20-%20007%20-%20HARDWORK%20-%20128%20TRAUMA%20DE%20EXTREMIDADE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1008,
+        "endPage": 1012,
+        "sourceHeading": "Trauma de Extremidade",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-30",
+        "topic": "Reanimação Neonatal",
+        "videoTitle": "HD - 007 - HARDWORK - 129 REANIMAÇÃO NEONATAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ALXdZqU1jTcleVUxtVihhgI/HD%20-%20007%20-%20HARDWORK%20-%20129%20REANIMA%C3%87%C3%83O%20NEONATAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1013,
+        "endPage": 1016,
+        "sourceHeading": "Reanimação Neonatal",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-7-aula-31",
+        "topic": "Tromboembolia Pulmonar",
+        "videoTitle": "HD - 007 - HARDWORK - 130 TROMBOEMBOLIA PULMONAR.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AEq7wcfACvmXSf0h5KnRMPs/HD%20-%20007%20-%20HARDWORK%20-%20130%20TROMBOEMBOLIA%20PULMONAR.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1017,
+        "endPage": 1019,
+        "sourceHeading": "Tromboembolia Pulmonar (TEP)",
+        "titleScore": 0.933
+      },
+      {
+        "id": "trilha-7-aula-32",
+        "topic": "Dislipidemias",
+        "videoTitle": "HD - 007 - HARDWORK - 131 DISLIPIDEMIAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AGbWE1U2_EIR2WyOoKUIXHQ/HD%20-%20007%20-%20HARDWORK%20-%20131%20DISLIPIDEMIAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": null,
+        "endPage": null,
+        "sourceHeading": null,
+        "titleScore": 0.218,
+        "note": "Aula disponível em vídeo; não foi localizado um capítulo de Dislipidemias no texto desta trilha no PDF fornecido."
+      }
+    ],
+    "trilha-8": [
+      {
+        "id": "trilha-8-aula-1",
+        "topic": "Fibrose Cística",
+        "videoTitle": "HD - 008 - HARDWORK - 100 FIBROSE CÍSTICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ACnJlSKUBLEr4gevUB1J1ug/HD%20-%20008%20-%20HARDWORK%20-%20100%20FIBROSE%20C%C3%8DSTICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1022,
+        "endPage": 1024,
+        "sourceHeading": "Fibrose Cística",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-2",
+        "topic": "Bioestatística",
+        "videoTitle": "HD - 008 - HARDWORK - 101 BIOESTATÍSTICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AEDaxW8UlmOdzVKq0rXTdWQ/HD%20-%20008%20-%20HARDWORK%20-%20101%20BIOESTAT%C3%8DSTICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1025,
+        "endPage": 1028,
+        "sourceHeading": "Bioestatística",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-3",
+        "topic": "Doenças Ocupacionais",
+        "videoTitle": "HD - 008 - HARDWORK - 102 DOENÇAS OCUPACIONAIS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AFMh1LBlktGgqfxQEC0G01Q/HD%20-%20008%20-%20HARDWORK%20-%20102%20DOEN%C3%87AS%20OCUPACIONAIS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1029,
+        "endPage": 1031,
+        "sourceHeading": "Doenças Ocupacionais",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-4",
+        "topic": "Legislação Trabalhista",
+        "videoTitle": "HD - 008 - HARDWORK - 103 LEGISLAÇÃO TRABALHISTA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AEbmleJKwacako9FxcRwyZM/HD%20-%20008%20-%20HARDWORK%20-%20103%20LEGISLA%C3%87%C3%83O%20TRABALHISTA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1032,
+        "endPage": 1034,
+        "sourceHeading": "Legislação Trabalhista",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-5",
+        "topic": "Vertigem",
+        "videoTitle": "HD - 008 - HARDWORK - 104 VERTIGEM.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AP1jmrEqugUxkUYFGh7v48c/HD%20-%20008%20-%20HARDWORK%20-%20104%20VERTIGEM.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1035,
+        "endPage": 1037,
+        "sourceHeading": "Vertigem",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-6",
+        "topic": "Osteoporose",
+        "videoTitle": "HD - 008 - HARDWORK - 105 OSTEOPOROSE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AA8t7hBOBEoOuG7HUKkHZlg/HD%20-%20008%20-%20HARDWORK%20-%20105%20OSTEOPOROSE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1038,
+        "endPage": 1042,
+        "sourceHeading": "Osteoporose",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-7",
+        "topic": "Esclerose Sistêmica",
+        "videoTitle": "HD - 008 - HARDWORK - 106 ESCLERESE SISTÊMICA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AC7X3WeDwALKua87hTZZeAM/HD%20-%20008%20-%20HARDWORK%20-%20106%20ESCLERESE%20SIST%C3%8AMICA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1043,
+        "endPage": 1045,
+        "sourceHeading": "Esclerose Sistêmica",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-8",
+        "topic": "Doenças da Hipófise",
+        "videoTitle": "HD - 008 - HARDWORK - 107 DOENÇAS DA HIPÓFISE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AGgbW5UYlmEbkc4esw1Uw6s/HD%20-%20008%20-%20HARDWORK%20-%20107%20DOEN%C3%87AS%20DA%20HIP%C3%93FISE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1046,
+        "endPage": 1050,
+        "sourceHeading": "Doenças da Hipófise",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-9",
+        "topic": "Reações Transfusionais",
+        "videoTitle": "HD - 008 - HARDWORK - 108 REAÇÕES TRANSFUSIONAIS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AI00uMicCo3bV_XhS_M-ksc/HD%20-%20008%20-%20HARDWORK%20-%20108%20REA%C3%87%C3%95ES%20TRANSFUSIONAIS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1051,
+        "endPage": 1054,
+        "sourceHeading": "Reações Transfusionais",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-10",
+        "topic": "Sarcoma",
+        "videoTitle": "HD - 008 - HARDWORK - 109 SARCOMA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AJ324uQiehc9UW4oyNMLKYc/HD%20-%20008%20-%20HARDWORK%20-%20109%20SARCOMA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1055,
+        "endPage": 1057,
+        "sourceHeading": "Sarcoma",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-11",
+        "topic": "Neoplasia do Trato Urinário",
+        "videoTitle": "HD - 008 - HARDWORK - 110 NEOPLASIA DO TRATO URINÁRIO.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHXkEigFfWUCdJZnrbf69tw/HD%20-%20008%20-%20HARDWORK%20-%20110%20NEOPLASIA%20DO%20TRATO%20URIN%C3%81RIO.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1058,
+        "endPage": 1061,
+        "sourceHeading": "Neoplasia do Trato Urinário",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-12",
+        "topic": "Metodologia de Pesquisa",
+        "videoTitle": "HD - 008 - HARDWORK - 111 METODOLOGIA DE PESQUISA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AIl73m4z3048bUBv8N_KDh0/HD%20-%20008%20-%20HARDWORK%20-%20111%20METODOLOGIA%20DE%20PESQUISA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1062,
+        "endPage": 1065,
+        "sourceHeading": "Metodologia de Pesquisa",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-13",
+        "topic": "Doenças da Paratireoide",
+        "videoTitle": "HD - 008 - HARDWORK - 112 DOENÇAS DA PARATIREOIDE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AAWHDKBJlQgerWQCvVvZZOM/HD%20-%20008%20-%20HARDWORK%20-%20112%20DOEN%C3%87AS%20DA%20PARATIREOIDE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1066,
+        "endPage": 1069,
+        "sourceHeading": "Doenças da Paratireoide",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-14",
+        "topic": "Bronquiolite",
+        "videoTitle": "HD - 008 - HARDWORK - 113 BRONQUIOLITE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AN_yG64WZLKR84v9WSD0BHQ/HD%20-%20008%20-%20HARDWORK%20-%20113%20BRONQUIOLITE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1070,
+        "endPage": 1072,
+        "sourceHeading": "Bronquiolite",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-15",
+        "topic": "Colite Pseudomembranosa",
+        "videoTitle": "HD - 008 - HARDWORK - 114 COLITE PSEUDOMEMBRANOSA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHVb5Ux2X8xNQ9XmhCPpBLI/HD%20-%20008%20-%20HARDWORK%20-%20114%20COLITE%20PSEUDOMEMBRANOSA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1073,
+        "endPage": 1075,
+        "sourceHeading": "Colite Pseudomembranosa",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-16",
+        "topic": "Ametropias",
+        "videoTitle": "HD - 008 - HARDWORK - 115 AMETROPIAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ALMCzxMdp2QqZJm-a2l8HAg/HD%20-%20008%20-%20HARDWORK%20-%20115%20AMETROPIAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1076,
+        "endPage": 1077,
+        "sourceHeading": "Ametropias",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-17",
+        "topic": "Incontinência Urinária",
+        "videoTitle": "HD - 008 - HARDWORK - 116 INCONTINÊNCIA URINÁRIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AGvj4T2TDn8cFsWxtvzOPpc/HD%20-%20008%20-%20HARDWORK%20-%20116%20INCONTIN%C3%8ANCIA%20URIN%C3%81RIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1078,
+        "endPage": 1081,
+        "sourceHeading": "Incontinência Urinária",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-18",
+        "topic": "Leptospirose",
+        "videoTitle": "HD - 008 - HARDWORK - 117 LEPTOSPIROSE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AKl5wTEpbkI_VryrfDFiYZg/HD%20-%20008%20-%20HARDWORK%20-%20117%20LEPTOSPIROSE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1082,
+        "endPage": 1084,
+        "sourceHeading": "Leptospirose",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-19",
+        "topic": "Malária",
+        "videoTitle": "HD - 008 - HARDWORK - 118 MALÁRIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AJEV5EJQMFwifNJBXB4289o/HD%20-%20008%20-%20HARDWORK%20-%20118%20MAL%C3%81RIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1085,
+        "endPage": 1087,
+        "sourceHeading": "Malária",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-20",
+        "topic": "Dermatomiosite",
+        "videoTitle": "HD - 008 - HARDWORK - 119 DERMATOMIOSITE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ALu3Y42Ej5Sft2IqD-6rQm4/HD%20-%20008%20-%20HARDWORK%20-%20119%20DERMATOMIOSITE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1088,
+        "endPage": 1090,
+        "sourceHeading": "Dermatomiosite",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-21",
+        "topic": "Prolapso Genital",
+        "videoTitle": "HD - 008 - HARDWORK - 120 PROLAPSO GENITAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AEbWKuLdUqr0H5PuEUjQnoU/HD%20-%20008%20-%20HARDWORK%20-%20120%20PROLAPSO%20GENITAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1091,
+        "endPage": 1094,
+        "sourceHeading": "Prolapso Genital",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-22",
+        "topic": "Gênero e Sexualidade",
+        "videoTitle": "HD - 008 - HARDWORK - 121 GÊNERO E SEXUALIDADE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHFXCUXPRURUgHlJUT8zLmo/HD%20-%20008%20-%20HARDWORK%20-%20121%20G%C3%8ANERO%20E%20SEXUALIDADE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1095,
+        "endPage": 1097,
+        "sourceHeading": "Gênero e Sexualidade",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-23",
+        "topic": "Síndrome Pós-Gastrectomia",
+        "videoTitle": "HD - 008 - HARDWORK - 122 SÍNDROME PÓS-GASTRECTOMIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AIFkNcJzIjv8DD-5xEA6ZWU/HD%20-%20008%20-%20HARDWORK%20-%20122%20S%C3%8DNDROME%20P%C3%93S-GASTRECTOMIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1098,
+        "endPage": 1099,
+        "sourceHeading": "Síndrome Pós-Gastrectomia",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-24",
+        "topic": "Abuso de Substâncias",
+        "videoTitle": "HD - 008 - HARDWORK - 123 ABUSO DE SUBSTÂNCIAS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AFrKG-5VmxvPrJyT7lEP8Dw/HD%20-%20008%20-%20HARDWORK%20-%20123%20ABUSO%20DE%20SUBST%C3%82NCIAS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1100,
+        "endPage": 1102,
+        "sourceHeading": "Abuso de Substâncias",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-25",
+        "topic": "Alterações Genitais na Infância",
+        "videoTitle": "HD - 008 - HARDWORK - 124 ALTERAÇÕES GENITAIS NA INFÂNCIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AKYa6-pP9jxoKd5AsKrYNNQ/HD%20-%20008%20-%20HARDWORK%20-%20124%20ALTERA%C3%87%C3%95ES%20GENITAIS%20NA%20INF%C3%82NCIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1103,
+        "endPage": 1105,
+        "sourceHeading": "Alterações Genitais na Infância",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-26",
+        "topic": "Avaliação Neonatal",
+        "videoTitle": "HD - 008 - HARDWORK - 125 AVALIAÇÃO NEONATAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/ACEDPhkhCafPuQ2nOweGxu0/HD%20-%20008%20-%20HARDWORK%20-%20125%20AVALIA%C3%87%C3%83O%20NEONATAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1106,
+        "endPage": 1109,
+        "sourceHeading": "Avaliação Neonatal",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-27",
+        "topic": "Isoimunização Rh",
+        "videoTitle": "HD - 008 - HARDWORK - 126 ISOIMUNIZAÇÃO RH.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AFvxn-we87jqpIl5ql9rljc/HD%20-%20008%20-%20HARDWORK%20-%20126%20ISOIMUNIZA%C3%87%C3%83O%20RH.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1110,
+        "endPage": 1113,
+        "sourceHeading": "Isoimunização Rh",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-28",
+        "topic": "Ortopedia",
+        "videoTitle": "HD - 008 - HARDWORK - 127 ORTOPEDIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/APkwgjB4lkReOeONd0eT-iU/HD%20-%20008%20-%20HARDWORK%20-%20127%20ORTOPEDIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1114,
+        "endPage": 1118,
+        "sourceHeading": "Ortopedia",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-29",
+        "topic": "Relações Uterofetais",
+        "videoTitle": "HD - 008 - HARDWORK - 128 RELAÇÕES UTEROFETAIS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AMqnFV5eBMlVvY4SuxTrypw/HD%20-%20008%20-%20HARDWORK%20-%20128%20RELA%C3%87%C3%95ES%20UTEROFETAIS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1119,
+        "endPage": 1122,
+        "sourceHeading": "Relações Uterofetais",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-30",
+        "topic": "Sepse Neonatal",
+        "videoTitle": "HD - 008 - HARDWORK - 129 SEPSE NEONATAL.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AHPNTxZooYB7Rj5-5zITUyE/HD%20-%20008%20-%20HARDWORK%20-%20129%20SEPSE%20NEONATAL.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1123,
+        "endPage": 1125,
+        "sourceHeading": "Sepse Neonatal",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-31",
+        "topic": "Síncope",
+        "videoTitle": "HD - 008 - HARDWORK - 130 SÍNCOPE.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AL0BQ4GU_C_c8gLf6R64yjk/HD%20-%20008%20-%20HARDWORK%20-%20130%20S%C3%8DNCOPE.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1126,
+        "endPage": 1130,
+        "sourceHeading": "Síncope",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-32",
+        "topic": "Modos Ventilatórios",
+        "videoTitle": "HD - 008 - HARDWORK - 131 MODOS VENTILATÓRIOS.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AMPNC15rXLugrJEcq95Me2A/HD%20-%20008%20-%20HARDWORK%20-%20131%20MODOS%20VENTILAT%C3%93RIOS.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1131,
+        "endPage": 1133,
+        "sourceHeading": "Modos Ventilatórios",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-33",
+        "topic": "Transtornos Alimentares",
+        "videoTitle": "HD - 008 - HARDWORK - 132 TRANSTORNOS ALIMENTARES.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AL7YQjJBVboNtrcjE8GYKew/HD%20-%20008%20-%20HARDWORK%20-%20132%20TRANSTORNOS%20ALIMENTARES.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1134,
+        "endPage": 1136,
+        "sourceHeading": "Transtornos Alimentares",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-34",
+        "topic": "Trauma Ocular",
+        "videoTitle": "HD - 008 - HARDWORK - 133 TRAUMA OCULAR.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AJxtR7DrLkD-68yMMi1dfas/HD%20-%20008%20-%20HARDWORK%20-%20133%20TRAUMA%20OCULAR.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1137,
+        "endPage": 1138,
+        "sourceHeading": "Trauma Ocular",
+        "titleScore": 1.0
+      },
+      {
+        "id": "trilha-8-aula-35",
+        "topic": "Violência",
+        "videoTitle": "HD - 008 - HARDWORK - 134 VIOLÊNCIA.mp4",
+        "url": "https://www.dropbox.com/scl/fo/2ypcohr8q00efivodhzny/AOuy3JUN0pX46JB4hjqaBCI/HD%20-%20008%20-%20HARDWORK%20-%20134%20VIOL%C3%8ANCIA.mp4?rlkey=z90bmrtcalj8vfup2bnw768uo&dl=0",
+        "startPage": 1139,
+        "endPage": 1141,
+        "sourceHeading": "Violência",
+        "titleScore": 1.0
+      }
+    ]
+  }
+}
